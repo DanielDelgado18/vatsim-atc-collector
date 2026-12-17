@@ -14,4 +14,11 @@ sesión de controlador en `data/sessions/AAAA-MM.csv`:
 | snapshots | lecturas en que apareció |
 | text | texto del controlador (p. ej. "I control CHA, GSO, AGS") para modelar el top-down |
 
+Además guarda:
+- `data/bookings/AAAA-MM.csv` (cada 10 min): reservas de ATC con `first_seen`/`last_seen`, para medir
+  con cuánta anticipación se reserva y cuántas sesiones ocurren sin reserva.
+- `data/events/AAAA-MM.csv` (cada 30 min): eventos de VATSIM con aeropuertos y organizadores.
+
+Cada corrida dura ~5 h 40 min y guarda cada 30 min (GitHub no garantiza los cron horarios).
+
 Datos públicos de VATSIM; uso personal.
