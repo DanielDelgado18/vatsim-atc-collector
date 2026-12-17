@@ -1,0 +1,64 @@
+callsign,cid,facility,frequency,logon,first_seen,last_seen,snapshots,text
+SY_GND,1786793,3,121.700,2026-12-16T19:13:36Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,"Sydney Ground | ATIS available on 118.55 | PDC YSSY | Airspace, Charts, Tools - vats.im/pac/tools | Pilot Procedures - vats.im/pac/pilot | ATC Feedback - vats.im/pac/helpdesk"
+SEQM_GND,1972407,3,121.900,2026-12-16T20:25:36Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,
+LPPT_TWR,1595407,4,118.105,2026-12-16T21:04:45Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,Lisboa Tower. DCL LPPT. Report your TOBT at vats.im/vdgs | Squawk Mode C on the ground. For updated charts - charts.portugal-vacc.org/#LPPT | For ATC feedback vats.im/pt_feedback
+MLB_GND,1812993,3,121.900,2026-12-16T21:43:09Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,
+EVV_TWR,1551156,4,118.700,2026-12-16T22:11:20Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,
+SVZM_CTR,2057811,6,128.500,2026-12-16T22:23:56Z,2026-12-17T00:31:01Z,2026-12-17T00:33:01Z,2,Maiquetia CENTRO/CENTER | Real ATC at SVZM | Solo validation vatsur.org/roster-ven
+DC_32_CTR,820279,6,133.725,2026-12-16T22:33:35Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,ZDC does NOT provide terminal service for PHL | Feedback? vzdc.org/feedback/new | CPDLC available on KUSA (enroute only)
+LGKR_APP,1579314,5,122.355,2026-12-16T22:42:34Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,Kerkira Radar | ATIS on 126.355 - Charts on briefing.hvacc.org - Coverage at vats.im/gr/sectormap | Feedback on vats.im/gr/atcfb
+SVMI_APP,1761125,5,120.100,2026-12-16T22:51:33Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,Aproximacion Maiquetia / Maiquetia Approach | Not real ATC at SVZM
+DEN_GND,1578567,3,121.850,2026-12-16T23:04:59Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,"Welcome to Denver! | All ramps are controlled! | Like my controlling? Let my bosses know! https //zdvartcc.org/feedback?cid=1578567 | Operating under a solo certificaiton, valid until 1/04/27 | Thanks for flying Denver!"
+SDF_E_GND,1701032,3,121.700,2026-12-16T23:09:25Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,
+HUF_H_APP,1577588,5,125.450,2026-12-16T23:10:49Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,"Controlling BMG, HUF | (Feedback, Charts, Pilot Info) flyindycenter.com"
+SFO_GND,934876,3,121.800,2026-12-16T23:11:33Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,SFO Ground | Feedback at oakartcc.org/pilots/feedback
+TPA_L_APP,1494647,5,120.475,2026-12-16T23:15:59Z,2026-12-17T00:31:01Z,2026-12-17T00:33:01Z,2,
+DEN_17_CTR,1809927,6,127.650,2026-12-16T23:16:26Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,"""Denver Center"" - CPDLC - [KUSA] (Enroute Only) | VFR Traffic Check In with Position and aircraft type on intital contact | Active until TBDz | On the scope, off the charts? Let my bosses know! zdvartcc.org/feedback?cid=1809927 | Thanks for Flying Denver, come back soon!"
+MYNN_APP,1207270,5,121.000,2026-12-16T23:18:09Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,Nassau Approach | Visit us at nassau.vatcar.net
+PWM_APP,1904583,5,119.750,2026-12-16T23:18:44Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,Portland Approach | How's my controlling? https //bvartcc.com/feedback
+TPA_TWR,1968071,4,119.500,2026-12-16T23:20:08Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,"Tampa Tower - Thanks for Flying! | Pushback is at your discretion, call for taxi. | How did I do? - https //zmaartcc.net/feedback"
+IND_W_APP,1623155,5,119.050,2026-12-16T23:23:33Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,
+ATL_CTR,1475401,6,132.975,2026-12-16T23:23:42Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,"https //www.ztlartcc.org/feedback/new | I control CHA, GSO, AGS"
+MDCS_CTR,1271734,6,124.300,2026-12-16T23:23:50Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,Santo Domingo Control
+MIA_061_CTR,1283594,6,132.200,2026-12-16T23:30:03Z,2026-12-17T00:31:01Z,2026-12-17T00:31:01Z,1,"Coverage within MIA TRACON, TPA TRACON, PBI TRACON, RSW TRACON, NQX RATCF | Coverage over MYNN above 12,000; | Coverage over MYGF, The Bahamas, and MBPV above 6,000. I do not control Orlando. Feedback? zmaartcc.net/feedback | CPDLC in use, logon code KUSA"
+NAT_FSS,1431902,1,131.900,2026-12-16T23:31:36Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,"""Shanwick Radio"" or ""Gander Radio"" | CPDLC (NATX) | Oceanic clearance (RCL) is required 30 mins prior to entering Oceanic Airspace. | Oceanic clearance available via CPDLC or nattrak.vatsim.net"
+SCEZ_N_CTR,1795034,6,129.100,2026-12-16T23:33:08Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,Santiago Radar | Don't know where to park at SCEL? -> www.imgur.com/c00h8vh | Logoff time
+SVMC_APP,1337047,5,119.700,2026-12-16T23:34:42Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,Maracaibo Aproximacion/Approach | AIRAC 2502 | feedback twitter.com/vatsimve
+SDF_E_TWR,1413693,4,124.200,2026-12-16T23:36:26Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,Estiamted time 0000 - 0400Z | Controlling SDF Tower. | Leave feedback https //flyindycenter.com/feedback
+ANC_N_APP,1769034,5,118.600,2026-12-16T23:39:41Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,"Covering PANC,PAMR,PAED,PAFR"
+TOR_CTR,939809,6,125.775,2026-12-16T23:41:49Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,Toronto Centre | Charts and Info - www.torontofir.ca
+CHI_35_CTR,1354520,6,134.875,2026-12-16T23:43:13Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,CPDLC KUSA (Enroute Only)
+CYUL_APP,1314808,5,132.850,2026-12-16T23:45:07Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,"Montreal Terminal - Bilingual services (EN/FR) | Charts and info - vats.im/cyul | Covering CYUL, CYMX, CYHU, CYJN and satellites / CYUL RWY 10/28 IS NOW TWY C"
+MTL_CTR,1528001,6,128.775,2026-12-16T23:46:51Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,Montreal Centre - Bilingual services (EN/FR) | Charts and info - vats.im/czul | CYUL RWY 10/28 IS NOW TWY C
+IND_E_TWR,1884997,4,120.900,2026-12-16T23:49:07Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,
+CYUL_GND,1322578,3,121.900,2026-12-16T23:49:27Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,Montreal Ground - Bilingual services (EN/FR) | Charts and info - vats.im/cyul | RWY 10/28 IS NOW TWY C
+IND_18_CTR,1338180,6,124.775,2026-12-16T23:50:11Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,"CPDLC available for ZID. Logon is KUSA. | Covering all Indy Center towered airfields. Tower closure times simulated. | Pilot information and feedback available at www.flyindycenter.com | Join the Indy Center Discord for community updates, event details, | airport operations and more! https //discord.indy.center"
+IND_20_CTR,1523136,6,126.375,2026-12-16T23:50:17Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,vCCS in use | Online until 1200am ET (0500z) | Live https //twitch.tv/stw222 | Visit https //flyindycenter.com to join the Indy Center community!
+IND_E_APP,1948998,5,124.950,2026-12-16T23:51:14Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,Online until roughly 12am EST (0500z) | Wanna leave feedback? Leave it here --> | flyindycenter.com/feedback/1948998 | Join the community! https //discord.indy.center/ | I'm the Southeast
+SDF_B_APP,1777974,5,123.675,2026-12-16T23:51:42Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,"Drop a note...https //flyindycenter.com/feedback | Join the Indy Center Discord for community updates, event details, | airport operations and more! https //discord.gg/quYNCbnDfw"
+CYUL_TWR,924281,4,119.900,2026-12-16T23:52:57Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,Montreal Tower - Bilingual services (EN/FR) | Charts and info - vats.im/cyul
+CYUL_DEP,1624105,5,124.650,2026-12-16T23:53:43Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,"Montreal Departures - Bilingual services (EN/FR) | I'm streaming! youtube.com/@TheCanadianController | Covering CYUL, CYMX, CYHU, CYJN and CYUL RWY 10/28 IS NOW TWY C"
+MSP_S_GND,1430792,3,121.900,2026-12-16T23:57:00Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,How'd I do? Let us know at minniecenter.org/feedback/create?controller=AE
+LAX_S1_TWR,1484040,4,120.950,2026-12-16T23:57:13Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,Callsign Los Angeles Tower - PDC/DCL AVBL | Covering KLAX - Charts at laartcc.org/airports | You have feedback? Submit it! laartcc.org/feedback | vCCS NOT IN USE - Online until 0130z
+LAX_S2_TWR,1123937,4,120.950,2026-12-16T23:57:29Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,
+EVV_GND,2013172,3,121.900,2026-12-16T23:57:48Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,
+CLT_GND,1446329,3,121.900,2026-12-16T23:58:54Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,
+HUF_GND,1539012,3,121.900,2026-12-16T23:59:05Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,
+EVV_W_APP,1827043,5,127.350,2026-12-16T23:59:50Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,"vCCS in use | Join the Indy Center Discord for community updates, event details, | airport operations and more! https //discord.indy.center | How's my controlling? flyindycenter.com/feedback/1827043"
+SCT_1_APP,1677974,5,128.050,2026-12-17T00:02:39Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,Training in progress with student. Please exercise patience.
+ZMO_581_CTR,1334128,6,126.275,2026-12-17T00:04:58Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,
+MIA_D_DEP,1625507,5,126.850,2026-12-17T00:06:11Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,
+CYUL_E_RMP,999499,3,122.075,2026-12-17T00:07:25Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,Montreal Apron - Bilingual services (EN/FR) | Charts and info - vats.im/cyul | Mercredis Montréal! Come fly with us!
+SLC_44_CTR,1653871,6,125.575,2026-12-17T00:07:27Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,Salt Lake Center | Crossroads of the West | Feedback welcome https //zlcartcc.org/feedback
+SLC_441_CTR,1222330,6,125.575,2026-12-17T00:07:57Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,"also serving BOI, SLC, MSO, BZN, GTF, BIL, HLN"
+CYUL_DEL,1785536,2,125.600,2026-12-17T00:08:43Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,Montreal Clearance Delivery - Bilingual services (EN/FR) | Charts and info - vats.im/cyul
+SY_TWR,1814679,4,120.500,2026-12-17T00:09:01Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,"Sydney Tower | ATIS available on 118.55 | PDC YSSY | Airspace, Charts, Tools - vats.im/pac/tools | Pilot Procedures - vats.im/pac/pilot | ATC Feedback - vats.im/pac/helpdesk"
+CLE_48_CTR,1892512,6,119.875,2026-12-17T00:12:37Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,Cleveland Center | Feedback? https //clevelandcenter.org/feedback | Who to call https //clevelandcenter.org/splits | Streaming https //www.twitch.tv/jedimasterbeck | CPDLC [KUSA] FL240+
+MBPV_APP,1333933,5,126.000,2026-12-17T00:13:31Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,Provo Approach | Covering MBPV and MBGT | How's my controlling? Visit nassau.vatcar.net/feedback
+CYHU_TWR,1112111,4,118.400,2026-12-17T00:17:24Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,St-Hubert Tower - Bilingual services (EN/FR) | Charts and info - vats.im/cyhu
+CPTL_APP,910411,5,135.150,2026-12-17T00:19:22Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,"Quebec and Ottawa Terminals - Bilingual services (EN/FR) | Charts and info - vats.im/czul | Covering CYOW, CYND, CYQB and satellites"
+SDF_D_APP,1730044,5,132.075,2026-12-17T00:19:44Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,
+SEA_E_TWR,1986457,4,119.900,2026-12-17T00:21:56Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,
+CYOW_DEL,1753922,2,119.400,2026-12-17T00:25:46Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,Ottawa Clearance Delivery - Bilingual services (EN/FR) | Charts and info - vats.im/cyow
+AUS_W_APP,1010912,5,119.000,2026-12-17T00:26:43Z,2026-12-17T00:31:01Z,2026-12-17T00:35:01Z,3,"Austin Approach - AUS, EDC, GTU, HYI | We'd love to hear from you! houston.center/feedback"
+EKCH_A_TWR,1714930,4,118.105,2026-12-17T00:32:40Z,2026-12-17T00:33:01Z,2026-12-17T00:35:01Z,2,Kastrup Tower - DCL [EKCH] | Briefing and TOBT at vatsca.org/efb | vatsca.org/feedback - Thank you for your feedback!
