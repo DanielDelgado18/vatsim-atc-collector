@@ -74,7 +74,7 @@ class Table:
             f = self.dir / f"{m}.csv"; tmp = f.with_suffix(".tmp")
             with open(tmp, "w", newline="", encoding="utf-8") as fh:
                 w = csv.DictWriter(fh, fieldnames=self.cols); w.writeheader()
-                for r in sorted(rows.values(), key=lambda r: (r.get("start", ""), str(r.get("id", "")))):
+                for r in sorted(rows.values(), key=lambda r: (r.get("start") or r.get("logon", ""), str(r.get("id") or r.get("callsign", "")))):
                     w.writerow({c: r.get(c, "") for c in self.cols})
             tmp.replace(f)
 
@@ -178,5 +178,32 @@ def main():
     return 0 if n_ok else 1
 
 
+def merge_from(other_root):
+    """Une los CSV de otra copia de data/ (p. ej. la nuestra antes de un conflicto) con los actuales.
+    Por clave se queda con la fila vista más recientemente y el first_seen más antiguo."""
+    other = Path(other_root)
+    specs = [("sessions", COLS, lambda r: (r["callsign"], r["logon"])),
+             ("bookings", BK_COLS, lambda r: str(r["id"])),
+             ("events", EV_COLS, lambda r: str(r["id"]))]
+    for folder, cols, key in specs:
+        for f in sorted((other / folder).glob("*.csv")):
+            t = Table(folder, cols, key)
+            cur = t.get(f.stem)
+            with open(f, newline="", encoding="utf-8") as fh:
+                for r in csv.DictReader(fh):
+                    k = key(r); c = cur.get(k)
+                    if c is None:
+                        cur[k] = r
+                    else:
+                        new = dict(r if r["last_seen"] >= c["last_seen"] else c)
+                        new["first_seen"] = min(r["first_seen"], c["first_seen"])
+                        if "snapshots" in new:
+                            new["snapshots"] = max(int(r["snapshots"] or 0), int(c["snapshots"] or 0))
+                        cur[k] = new
+            t.save()
+
+
 if __name__ == "__main__":
+    if len(sys.argv) == 3 and sys.argv[1] == "--merge":
+        merge_from(sys.argv[2]); sys.exit(0)
     sys.exit(main())

@@ -25,6 +25,8 @@ jobs:
     timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main          # siempre la versión más nueva, no la del momento en que se encoló la corrida
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -37,11 +39,18 @@ jobs:
           git config user.email "atc-collector@users.noreply.github.com"
           end=$(( $(date +%s) + $(python -c "print(int(float('$HOURS')*3600))") ))
           while [ $(date +%s) -lt $end ]; do
+            # partir siempre de lo último publicado
+            git fetch -q origin main && git reset -q --hard origin/main
             left=$(( end - $(date +%s) ))
             DURATION=$(( left < 1800 ? left : 1800 )) python collect.py || true
             git add data
-            if ! git diff --cached --quiet; then
-              git commit -qm "ATC $(date -u +%Y-%m-%dT%H:%MZ)"
-              for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+            git diff --cached --quiet && continue
+            git commit -qm "ATC $(date -u +%Y-%m-%dT%H:%MZ)"
+            if ! git push -q origin HEAD:main; then
+              # alguien publicó mientras tanto: unir datos en vez de pelear con git
+              rm -rf /tmp/mine && cp -r data /tmp/mine
+              git fetch -q origin main && git reset -q --hard origin/main
+              python collect.py --merge /tmp/mine
+              git add data && git commit -qm "ATC $(date -u +%Y-%m-%dT%H:%MZ) (unido)" && git push -q origin HEAD:main || echo "no se pudo publicar"
             fi
           done
