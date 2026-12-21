@@ -30,7 +30,7 @@ class Mapper:
         self.freq_major = {k: v[0] for k, v in best.items()}
         self._cache.clear()
 
-    def _vg_guess(self, cs, pre, typ, mid, freq):
+    def _vg_guess(self, cs, pre, typ, mid, freq, mid_raw=None):
         keys = self.a.pos_index.get((pre, typ), [])
         if not keys:
             return None, None
@@ -42,15 +42,16 @@ class Mapper:
             m = [p for p in cand if p["freq"] == f]
             if len(m) >= 1:
                 return min(m, key=lambda p: len(p["id"]))["key"], "alta"
+        # id exacto antes que "posición sin frecuencia" y con el infijo tal cual ("MIA_06" -> 06, no 46)
+        exact = f"{pre}_{typ}" if not mid else f"{pre}_{mid_raw or mid}_{typ}"
+        for p in cand:
+            if p["id"] in (cs, exact) or (mid and p["id"] in (mid_raw, mid)):
+                return p["key"], "alta"
         nofreq = [p for p in cand if not p["freq"]]
         if nofreq:
             return nofreq[0]["key"], "alta"
-        exact = f"{pre}_{typ}" if not mid else f"{pre}_{mid}_{typ}"
-        for p in cand:
-            if p["id"] in (cs, exact):
-                return p["key"], "alta"
         if mid:
-            tiers = [lambda i: i == mid, lambda i: i.endswith(mid), lambda i: i.startswith(mid),
+            tiers = [lambda i: i.endswith(mid), lambda i: i.startswith(mid),
                      lambda i: mid.startswith(i) and len(i) >= 2, lambda i: mid in i]
             for t in tiers:
                 h = [p for p in cand if t(p["id"])]
@@ -71,7 +72,7 @@ class Mapper:
         if len(parts) < 2:
             self._cache[k] = ([], None, None); return self._cache[k]
         pre, typ = parts[0], parts[-1]
-        mid = "".join(p for p in parts[1:-1] if p)
+        mid = mid_raw = "".join(p for p in parts[1:-1] if p)
         if mid.isdigit():
             mid = mid.lstrip("0") or "0"
         units, conf, icao = [], "alta", None
@@ -79,7 +80,7 @@ class Mapper:
             icao = self.a.resolve_airport(pre)
             if icao:
                 units.append(f"A:{icao}:{LOCAL.get(typ, 'APP')}")
-            vg, c = self._vg_guess(cs, pre, typ, mid, _nf(freq))
+            vg, c = self._vg_guess(cs, pre, typ, mid, _nf(freq), mid_raw)
             if vg:
                 units.append(f"P:{vg}")
             if typ in APPS:
@@ -90,7 +91,7 @@ class Mapper:
             root = "_".join(parts[:-1])
             fu = self.a.fir_units_for(root)
             units.extend(fu)
-            vg, c = self._vg_guess(cs, pre, typ, mid, _nf(freq))
+            vg, c = self._vg_guess(cs, pre, typ, mid, _nf(freq), mid_raw)
             if vg:
                 units.append(f"P:{vg}"); conf = c
             else:

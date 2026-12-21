@@ -35,12 +35,19 @@ _NONE = [
     re.compile(r"\bno\s+top[\s-]?down\b(?!\s+(?:for|to|at|over)\s+[A-Z])", re.I),
     re.compile(r"\btop[\s-]?down\s+(?:service\s+)?(?:is\s+)?not\s+(?:provided|available)\b", re.I),
 ]
+# "Covering BIKF & BIRK top-down", "Covering JFK top down": solo esos, salvo que el resto del segmento
+# sea amplio ("and satellites", "other ... airports", FIRs, "if local ... offline")
+_COVER = re.compile(rf"\b(?:covering|covers)\s+(?:top[\s-]?down\s+)?(?=(?-i:[A-Z0-9]{{3,4}}\b)){_LIST}([^|]*)", re.I)
+_COVER_BROAD = re.compile(r"\bsat(?:s|el+ites?)\b|airports|sectors?\b|\bTMA\b|\bareas?\b|\bFIRs?\b|\bapron|"
+                          r"\b(?:if|when|where)\s+(?:no\s+)?local|\bother\b|\d{3}\.\d|\bFL\s?\d{3}\s+and\s+above|"
+                          r"\babove\s+FL|^\s*(?:covering|covers)\s+\S+\s+for\b|[A-Z]{4}/[A-Z]{2}\b", re.I)
 _ENROUTE_ONLY = re.compile(r"\b(?:en[\s-]?route|enroute)\s+(?:services?\s+)?only\b", re.I)
 # señales de cobertura amplia: si aparecen, una lista "solo X" no restringe (p. ej. "+ satellites")
-_BROAD = re.compile(r"satellites|coverage within|\bcovering\b|\bTRACONs?\b|all (?:towered )?airports", re.I)
+_BROAD = re.compile(r"satellites|coverage within|\bcovering\s+(?:all\b|(?-i:[a-z]))|\bTRACONs?\b|all (?:towered )?airports", re.I)
 _STOP = {"SFC", "GND", "UNL", "MSL", "AGL", "ATS", "FIS", "IFR", "VFR",
          "THE", "AND", "FOR", "ALL", "ATC", "NOT", "TOP", "DOWN", "ONLY", "WITH", "ABOVE", "BELOW", "CPDLC",
-         "KUSA", "TRACON", "FEEDBACK", "CHARTS", "SERVICE", "TERMINAL"}
+         "KUSA", "TRACON", "FEEDBACK", "CHARTS", "SERVICE", "TERMINAL",
+         "DEL", "RMP", "TWR", "APP", "DEP", "CTR", "FSS", "RWY", "TWY"}
 
 
 def _items(s):
@@ -66,6 +73,13 @@ def parse(lines):
         for rx in _NOT:
             for m in rx.finditer(line):
                 res["exclude"] += _items(m.group(1))
+        for m in _COVER.finditer(line):
+            pre = line[max(0, m.start() - 25):m.start()].lower()
+            its = _items(m.group(1))
+            if (_COVER_BROAD.search(m.group(0)) or re.search(r"\bnot\b|n't|\balso\s*$", pre)
+                    or not its or not all(re.fullmatch(r"[A-Z0-9]{3,4}", i) for i in its)):
+                continue
+            res["include"] += its
         for rx in _ONLY:
             for m in rx.finditer(line):
                 pre = line[max(0, m.start() - 25):m.start()].lower()
