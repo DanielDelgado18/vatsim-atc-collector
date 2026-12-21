@@ -1,0 +1,153 @@
+{
+ "generated": "2026-12-16",
+ "period": "17 nov – 14 dic 2026",
+ "predictions": 806400,
+ "entities": 400,
+ "horizons": [
+  {
+   "h": 1,
+   "naive": 0.1017,
+   "model": 0.0753,
+   "improvement_pct": 26,
+   "by_kind": {
+    "Aeropuerto con cualquier ATC": 26,
+    "Aeropuerto con torre": 24,
+    "Sector en ruta": 28
+   }
+  },
+  {
+   "h": 2,
+   "naive": 0.1697,
+   "model": 0.0981,
+   "improvement_pct": 42,
+   "by_kind": {
+    "Aeropuerto con cualquier ATC": 43,
+    "Aeropuerto con torre": 41,
+    "Sector en ruta": 42
+   }
+  },
+  {
+   "h": 3,
+   "naive": 0.2087,
+   "model": 0.1012,
+   "improvement_pct": 52,
+   "by_kind": {
+    "Aeropuerto con cualquier ATC": 52,
+    "Aeropuerto con torre": 50,
+    "Sector en ruta": 53
+   }
+  },
+  {
+   "h": 6,
+   "naive": 0.2545,
+   "model": 0.102,
+   "improvement_pct": 60,
+   "by_kind": {
+    "Aeropuerto con cualquier ATC": 62,
+    "Aeropuerto con torre": 59,
+    "Sector en ruta": 58
+   }
+  },
+  {
+   "h": 12,
+   "naive": 0.2916,
+   "model": 0.1016,
+   "improvement_pct": 65,
+   "by_kind": {
+    "Aeropuerto con cualquier ATC": 69,
+    "Aeropuerto con torre": 64,
+    "Sector en ruta": 61
+   }
+  },
+  {
+   "h": 24,
+   "naive": 0.1851,
+   "model": 0.1014,
+   "improvement_pct": 45,
+   "by_kind": {
+    "Aeropuerto con cualquier ATC": 45,
+    "Aeropuerto con torre": 46,
+    "Sector en ruta": 46
+   }
+  }
+ ],
+ "calibration": [
+  {
+   "pred": 0.03,
+   "real": 0.034,
+   "n": 454169
+  },
+  {
+   "pred": 0.145,
+   "real": 0.146,
+   "n": 117257
+  },
+  {
+   "pred": 0.247,
+   "real": 0.244,
+   "n": 76353
+  },
+  {
+   "pred": 0.343,
+   "real": 0.342,
+   "n": 49424
+  },
+  {
+   "pred": 0.451,
+   "real": 0.453,
+   "n": 32464
+  },
+  {
+   "pred": 0.543,
+   "real": 0.539,
+   "n": 27096
+  },
+  {
+   "pred": 0.653,
+   "real": 0.655,
+   "n": 20608
+  },
+  {
+   "pred": 0.744,
+   "real": 0.742,
+   "n": 14914
+  },
+  {
+   "pred": 0.845,
+   "real": 0.846,
+   "n": 10892
+  },
+  {
+   "pred": 0.939,
+   "real": 0.93,
+   "n": 3223
+  }
+ ],
+ "cid": [
+  {
+   "h": 1,
+   "without": 0.2019,
+   "with": 0.1773
+  },
+  {
+   "h": 2,
+   "without": 0.2277,
+   "with": 0.2021
+  },
+  {
+   "h": 3,
+   "without": 0.1822,
+   "with": 0.1724
+  },
+  {
+   "h": 6,
+   "without": 0.1179,
+   "with": 0.1181
+  },
+  {
+   "h": 12,
+   "without": 0.0781,
+   "with": 0.0781
+  }
+ ]
+}
