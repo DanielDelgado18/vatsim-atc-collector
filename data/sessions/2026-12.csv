@@ -10849,7 +10849,7 @@ CYVR_APP,1422160,5,128.600,2026-12-27T16:45:53Z,2026-12-27T16:47:24Z,2026-12-27T
 FAOR_APP,1147110,5,124.500,2026-12-27T16:46:21Z,2026-12-27T16:47:24Z,2026-12-27T19:13:35Z,79,"""Johannesburg Radar"" | Submit TOBT @ vats.im/vdgs | VFR report POB, Endurance and Intentions on initial call | Charts chartfox.org/FAOR | We love feedback! Submit it at vats.im/ssa/feedback"
 SAN_GND,1586555,3,199.998,2026-12-27T16:46:46Z,2026-12-27T16:47:24Z,2026-12-27T18:51:35Z,68,
 LECB_RE_CTR,1513609,6,132.655,2026-12-27T16:47:02Z,2026-12-27T16:49:24Z,2026-12-27T17:45:28Z,31,Barcelona Control - CPDLC and PDC [CBRE]. | My active sector vats.im/lexx (Not covering BCN TMA) | Charts at chartfox.org - We love feedback! vats.im/es-feedback
-SEQM_APP,1500807,5,121.200,2026-12-27T16:47:08Z,2026-12-27T16:49:24Z,2026-12-28T00:55:46Z,302,Quito Approach EN/ES | Covering SELT and SEQM | Visit us ecuador.vatsur.org
+SEQM_APP,1500807,5,121.200,2026-12-27T16:47:08Z,2026-12-27T16:49:24Z,2026-12-28T00:59:48Z,305,Quito Approach EN/ES | Covering SELT and SEQM | Visit us ecuador.vatsur.org
 FACT_APP,1835499,5,119.700,2026-12-27T16:47:48Z,2026-12-27T16:49:24Z,2026-12-27T18:01:31Z,40,"""Cape Town Approach"" | Submit TOBT @ vats.im/vdgs | VFR report POB, Endurance and Intentions on initial call | Charts chartfox.org/FACT | We love feedback! Submit it at vats.im/ssa/feedback"
 CAK_TWR,1791349,4,134.750,2026-12-27T16:48:00Z,2026-12-27T16:49:24Z,2026-12-27T17:47:28Z,32,Akron Tower
 EYVI_TWR,2023884,4,118.205,2026-12-27T16:48:27Z,2026-12-27T16:49:24Z,2026-12-27T22:27:36Z,223,VILNIUS TOWER | SOLO | Passing 2500 ft contact with APPROACH | My sector vats.im/EYVL-sector | for charts and sceneries ltvacc.org
@@ -11021,7 +11021,7 @@ EDLW_TWR,1964760,4,134.180,2026-12-27T18:39:28Z,2026-12-27T18:41:33Z,2026-12-27T
 MROC_C_APP,1907400,5,119.600,2026-12-27T18:40:35Z,2026-12-27T18:41:33Z,2026-12-27T20:37:28Z,104,Coco Control | English & Spanish | vatca.org (Merry Christmas)
 OIIE_GND,2012200,3,121.600,2026-12-27T18:40:50Z,2026-12-27T18:41:33Z,2026-12-27T18:41:33Z,1,
 EDYY_S_CTR,1491301,6,134.330,2026-12-27T18:40:52Z,2026-12-27T18:41:33Z,2026-12-27T18:45:33Z,3,Supervising | Testing only!! | Send us your feedback via beluxvacc.org/feedback
-OIIE_GND,2012200,3,121.600,2026-12-27T18:42:19Z,2026-12-27T18:43:33Z,2026-12-28T00:55:46Z,241,IKA Ground - DCL [OIIE] | Report Callsign & Position on initial Contact. | Visit us @ vatir.ir - Feedback & inquiries @ hq.vatsim.me/feedback
+OIIE_GND,2012200,3,121.600,2026-12-27T18:42:19Z,2026-12-27T18:43:33Z,2026-12-28T01:15:48Z,252,IKA Ground - DCL [OIIE] | Report Callsign & Position on initial Contact. | Visit us @ vatir.ir - Feedback & inquiries @ hq.vatsim.me/feedback
 SJU_2_CTR,1578257,6,118.150,2026-12-27T18:43:19Z,2026-12-27T18:45:33Z,2026-12-27T18:47:33Z,2,
 ATL_CTR,1595535,6,132.975,2026-12-27T18:43:27Z,2026-12-27T18:45:33Z,2026-12-28T00:03:44Z,213,Atlanta Center | https //www.ztlartcc.org/feedback/new | CPDLC KUSA
 LPMA_TWR,1917387,4,124.660,2026-12-27T18:43:30Z,2026-12-27T18:45:33Z,2026-12-27T19:15:35Z,17,Madeira Tower. | For updated charts - charts.portugal-vacc.org/#LPMA | For ATC feedback vats.im/pt_feedback
@@ -11146,9 +11146,9 @@ LROP_GND,1789174,3,121.855,2026-12-27T19:41:37Z,2026-12-27T19:43:37Z,2026-12-27T
 EGPH_GND,1378727,3,121.755,2026-12-27T19:41:59Z,2026-12-27T19:43:37Z,2026-12-27T22:25:36Z,129,Edinburgh Ground | INITIAL CLIMB ALTITUDE 6000 FEET | Submit feedback at vatsim.uk/atcfb?cid=1378727
 SEA_E_TWR,1533050,4,119.900,2026-12-27T19:43:15Z,2026-12-27T19:43:37Z,2026-12-27T21:05:31Z,86,
 UMMV_CTR,1886024,6,120.725,2026-12-27T19:46:27Z,2026-12-27T19:47:37Z,2026-12-27T21:13:33Z,89,"Minsk-Control | Top-Down ATC service for UMMS, UMIO, UMII, UMOO, UMGG, UMMG, UMBB if local ATC is offline | Minsk FIR Discord vats.im/ummv-discord"
-WPG_CTR,1279035,6,124.000,2026-12-27T19:46:36Z,2026-12-27T19:47:37Z,2026-12-28T00:55:46Z,207,"Thanks for flying with the Winnipeg FIR! | Questions, comments or feedback? We want to hear it! | Visit us at winnipegfir.ca."
+WPG_CTR,1279035,6,124.000,2026-12-27T19:46:36Z,2026-12-27T19:47:37Z,2026-12-28T01:23:48Z,222,"Thanks for flying with the Winnipeg FIR! | Questions, comments or feedback? We want to hear it! | Visit us at winnipegfir.ca."
 SEA_W_APP,1227036,5,125.600,2026-12-27T19:47:11Z,2026-12-27T19:47:37Z,2026-12-27T19:53:39Z,5,
-SVZM_W_CTR,1761125,6,123.800,2026-12-27T19:48:57Z,2026-12-27T19:49:39Z,2026-12-28T00:55:46Z,205,Control Maiquetia / Maiquetia Control | SVZM ACC SCT 1 - 3 - 5 | Welcome to Venezuela
+SVZM_W_CTR,1761125,6,123.800,2026-12-27T19:48:57Z,2026-12-27T19:49:39Z,2026-12-28T01:23:48Z,220,Control Maiquetia / Maiquetia Control | SVZM ACC SCT 1 - 3 - 5 | Welcome to Venezuela
 EDLW_TWR,2003728,4,134.180,2026-12-27T19:49:03Z,2026-12-27T19:49:39Z,2026-12-27T20:51:31Z,75,Dortmund Tower | You have feedback? Submit it! feedback.vatger.de
 LSGG_A_GND,1838027,3,121.855,2026-12-27T19:52:26Z,2026-12-27T19:53:39Z,2026-12-27T21:11:33Z,84,"Geneva Apron, Bonjour | ATIS 135.580 | Find validated routes routes.vacc.ch, read our charts charts.vacc.ch, feedback fb.vacc.ch"
 EPWW_DTC_CTR,1557118,6,125.340,2026-12-27T19:52:38Z,2026-12-27T19:53:39Z,2026-12-27T21:01:31Z,78,"Warszawa Radar | CPDLC/DCL FL95+ [EPD4] | Sector D+T+C | Check coverage at vats.im/firepww | Check pilot briefings, charts and submit your feedback on plvacc.pl"
@@ -11163,12 +11163,12 @@ SAN_1_TWR,1207285,4,199.998,2026-12-27T19:57:38Z,2026-12-27T19:59:39Z,2026-12-27
 SAN_2_TWR,1714885,4,118.300,2026-12-27T19:57:46Z,2026-12-27T19:59:39Z,2026-12-27T21:15:33Z,83,
 EDDB_AS_APP,1759212,5,121.130,2026-12-27T19:58:21Z,2026-12-27T19:59:39Z,2026-12-27T21:17:33Z,84,Callsign BERLIN ARRIVAL | REPORT ONLY CALLSIGN - Briefing vats.im/eddb | Submit your feedback at feedback.vatger.de
 SEQM_GND,1914206,3,121.900,2026-12-27T19:58:47Z,2026-12-27T19:59:39Z,2026-12-27T20:37:28Z,62,Quito Ground EN/ES | Visit us ecuador.vatsur.org
-TFFF_TWR,1288763,4,118.500,2026-12-27T20:00:06Z,2026-12-27T20:01:39Z,2026-12-28T00:55:46Z,199,Martinique Tower - Feedback @ vats.im/fbcar | Want to become a controller? Join us @ vats.im/joincar | English Service
+TFFF_TWR,1288763,4,118.500,2026-12-27T20:00:06Z,2026-12-27T20:01:39Z,2026-12-28T00:59:48Z,202,Martinique Tower - Feedback @ vats.im/fbcar | Want to become a controller? Join us @ vats.im/joincar | English Service
 LPPT_GND,1947232,3,121.755,2026-12-27T20:02:31Z,2026-12-27T20:03:39Z,2026-12-27T21:07:31Z,76,Lisboa Ground. DCL LPPT. Report your TOBT at vats.im/vdgs | Squawk Mode C on the ground. For updated charts - charts.portugal-vacc.org/#LPPT | For ATC feedback vats.im/pt_feedback
 ATL_APP,1015125,5,133.475,2026-12-27T20:03:27Z,2026-12-27T20:05:39Z,2026-12-27T22:33:36Z,121,
 TPA_L_APP,1666096,5,199.998,2026-12-27T20:06:43Z,2026-12-27T20:07:39Z,2026-12-27T20:29:28Z,54,
 EDDM_S_TWR,1857659,4,120.505,2026-12-27T20:06:52Z,2026-12-27T20:07:39Z,2026-12-27T22:37:38Z,123,Muenchen Tower - DCL [EDDM] | Briefing at vats.im/eddm | We <3 feedback.vatger.de
-OAK_GND,1724170,3,121.750,2026-12-27T20:07:59Z,2026-12-27T20:09:39Z,2026-12-28T00:55:46Z,195,
+OAK_GND,1724170,3,121.750,2026-12-27T20:07:59Z,2026-12-27T20:09:39Z,2026-12-28T00:57:48Z,197,
 MZ_OBS,1131338,6,199.998,2026-12-27T20:10:16Z,2026-12-27T20:11:39Z,2026-12-27T20:11:39Z,1,"Warszawa Radar | CPDLC/DCL FL95+ [EPXX] | Sector ALLFIR | Check coverage at vats.im/firepww | Check pilot briefings, charts and submit your feedback on plvacc.pl"
 EDDK_GND,1851819,3,121.730,2026-12-27T20:12:52Z,2026-12-27T20:13:39Z,2026-12-27T23:03:40Z,134,Koeln/Bonn Ground | PDC/DCL Datalink [EDDK] - Pilotbriefing vats.im/eddk | You have feedback? Submit it! feedback.vatger.de
 EDTZ_I_TWR,1807678,4,124.355,2026-12-27T20:13:56Z,2026-12-27T20:14:19Z,2026-12-27T21:29:33Z,65,Konstanz Radio hat geöffnet | VFR Traffic ist wilkommen
@@ -11228,13 +11228,13 @@ EGLL_N_APP,1430180,5,119.730,2026-12-27T21:04:04Z,2026-12-27T21:05:31Z,2026-12-2
 MCO_E_APP,1487925,5,124.800,2026-12-27T21:05:14Z,2026-12-27T21:05:31Z,2026-12-27T23:15:40Z,71,"Welcome to Orlando, the city of Disney, I-4, and consecutive thunderstorms. | I cover MCO MLB, SFB, TIX, ORL, LEE, ISM, and whatever else this place has."
 MIA_06_CTR,1490375,6,132.200,2026-12-27T21:07:31Z,2026-12-27T21:09:31Z,2026-12-28T00:33:46Z,111,"Coverage within TPA TRACON, PBI TRACON, RSW TRACON, NQX RATCF | I control Tampa, not Orlando | Feedback Welcome https //zmaartcc.net/feedback"
 EGPH_TWR,1581136,4,118.705,2026-12-27T21:08:30Z,2026-12-27T21:09:31Z,2026-12-27T21:33:33Z,14,Edinburgh Tower | INITIAL CLIMB ALTITUDE 6000 FEET | Submit feedback at vatsim.uk/atcfb?cid=1581136
-MCO_W_TWR,1497843,4,199.998,2026-12-27T21:10:06Z,2026-12-27T21:11:31Z,2026-12-28T00:55:46Z,121,Mickey's Corporate Office | Push And Start is at Pilots Descresion
+MCO_W_TWR,1497843,4,124.300,2026-12-27T21:10:06Z,2026-12-27T21:11:31Z,2026-12-28T01:23:48Z,136,Mickey's Corporate Office | Push And Start is at Pilots Descresion
 MIA_D_DEP,1275389,5,126.850,2026-12-27T21:10:07Z,2026-12-27T21:11:31Z,2026-12-27T22:25:36Z,41,
 MIA_N_TWR,1378014,4,118.300,2026-12-27T21:10:16Z,2026-12-27T21:11:31Z,2026-12-28T00:17:44Z,101,https //zmaartcc.net/feedback | Leave a feadback!!!!!! I wanna show all the other controllers im a good boy
 ORD_S_TWR,1428167,4,120.750,2026-12-27T21:10:51Z,2026-12-27T21:11:31Z,2026-12-27T23:15:40Z,68,POSSIBLY STREAMING AT https //www.twitch.tv/officerdown17
-MCO_E_TWR,1517715,4,118.450,2026-12-27T21:11:07Z,2026-12-27T21:11:31Z,2026-12-28T00:55:46Z,121,On Solo | Leave Feedback https //zjxartcc.org/feedback/new | Need Charts? https //chartfox.org/KMCO
+MCO_E_TWR,1517715,4,118.450,2026-12-27T21:11:07Z,2026-12-27T21:11:31Z,2026-12-28T01:23:48Z,136,On Solo | Leave Feedback https //zjxartcc.org/feedback/new | Need Charts? https //chartfox.org/KMCO
 SAN_W_APP,1851694,5,119.600,2026-12-27T21:13:28Z,2026-12-27T21:15:33Z,2026-12-27T21:33:33Z,10,
-MCO_W_GND,1373016,3,121.800,2026-12-27T21:13:29Z,2026-12-27T21:15:33Z,2026-12-28T00:55:46Z,118,
+MCO_W_GND,1373016,3,121.800,2026-12-27T21:13:29Z,2026-12-27T21:15:33Z,2026-12-28T01:23:48Z,133,
 EDDM_NH_APP,1503628,5,128.030,2026-12-27T21:13:42Z,2026-12-27T21:15:33Z,2026-12-27T21:15:33Z,1,Muenchen Radar | Briefing at vats.im/eddm | We <3 feedback.vatger.de
 SAN_TWR,1760280,4,118.300,2026-12-27T21:14:38Z,2026-12-27T21:15:33Z,2026-12-27T22:29:36Z,40,
 SCT_1_APP,1652285,5,128.050,2026-12-27T21:14:52Z,2026-12-27T21:15:33Z,2026-12-27T22:21:36Z,36,
@@ -11292,11 +11292,11 @@ CZQO_FSS,1809927,1,131.700,2026-12-27T21:44:35Z,2026-12-27T21:45:35Z,2026-12-27T
 EGPH_TWR,1581136,4,118.705,2026-12-27T21:44:56Z,2026-12-27T21:45:35Z,2026-12-27T22:23:36Z,21,Edinburgh Tower | INITIAL CLIMB ALTITUDE 6000 FEET | Submit feedback at vatsim.uk/atcfb?cid=1581136
 EDLV_TWR,1810826,4,129.405,2026-12-27T21:48:51Z,2026-12-27T21:49:35Z,2026-12-27T22:47:38Z,32,Niederrhein Tower | PDC/DCL Datalink [EDLV] - Pilotbriefing vats.im/edlv | You have feedback? Submit it! feedback.vatger.de
 EPBY_TWR,1787970,4,131.005,2026-12-27T21:49:16Z,2026-12-27T21:51:35Z,2026-12-27T23:09:40Z,43,Bydgoszcz Tower | PROCEDURAL CONTROL | Pilot briefing and charts on vats.im/epby | Check airports coverage and submit your feedback on plvacc.pl
-JAX_30_CTR,1146612,6,135.925,2026-12-27T21:50:44Z,2026-12-27T21:51:35Z,2026-12-28T00:55:46Z,99,"CPDLC available on KUSA | No CPDLC clearances available, enroute services only. | Want to see the other side? Come visit my channel. Streaming as much as the wife will allow! | www.youtube.com/@RadarContactLostZJX"
+JAX_30_CTR,1146612,6,135.925,2026-12-27T21:50:44Z,2026-12-27T21:51:35Z,2026-12-28T01:23:48Z,114,"CPDLC available on KUSA | No CPDLC clearances available, enroute services only. | Want to see the other side? Come visit my channel. Streaming as much as the wife will allow! | www.youtube.com/@RadarContactLostZJX"
 EPWA_APP,1427633,5,128.805,2026-12-27T21:50:53Z,2026-12-27T21:51:35Z,2026-12-27T23:13:40Z,45,Okecie Tower | *CDM is in use* | PDC/DCL [EPWA] | Briefing and charts on vats.im/epwa | Submit your TOBT at vats.im/EPWA-ACDM | Check airports coverage and submit your feedback on plvacc.pl
 LPPC_CTR,1852829,6,132.850,2026-12-27T21:51:30Z,2026-12-27T21:53:35Z,2026-12-27T22:37:38Z,25,"Lisboa Control - CPDLC LOGON LPPC | Covers LPPT, LPPR, LPFR, LPMA, LPPS and LPCS unless local ATC available | For updated charts - charts.portugal-vacc.org / For ATC feedback vats.im/pt_feedback"
 RPLL_APP,1504338,5,124.800,2026-12-27T21:51:41Z,2026-12-27T21:53:35Z,2026-12-27T23:57:42Z,67,"Manila Approach | Top-down RPLC, RPLL, RPLB, RPLS | Charts available at linktr.ee/vatphil | Philippines vACC vatphil.com | We love feedback! hq.vat-sea.com/atc/feedback"
-RDU_E_GND,1601729,3,121.900,2026-12-27T21:54:47Z,2026-12-27T21:55:35Z,2026-12-28T00:55:46Z,97,
+RDU_E_GND,1601729,3,121.900,2026-12-27T21:54:47Z,2026-12-27T21:55:35Z,2026-12-28T01:23:48Z,112,
 SVMI_TWR,1337047,4,118.100,2026-12-27T21:56:55Z,2026-12-27T21:57:35Z,2026-12-27T22:41:38Z,25,Maiquetia Torre/Tower | AIRAC 2502 | Transponder S on ground/ en tierra
 BHM_GND,1808096,3,121.700,2026-12-27T21:57:09Z,2026-12-27T21:59:35Z,2026-12-27T22:55:38Z,31,Welcome to KBHM | S1 Controller | How´s my controlling? https //www.ztlartcc.org/feedback/new
 GSO_APP,1874878,5,124.350,2026-12-27T22:00:52Z,2026-12-27T22:01:35Z,2026-12-28T00:41:46Z,87,Greensboro Approach
@@ -11309,7 +11309,7 @@ CHI_Z1_APP,1223848,5,119.000,2026-12-27T22:05:23Z,2026-12-27T22:07:35Z,2026-12-2
 BDL_TWR,1604467,4,120.300,2026-12-27T22:05:48Z,2026-12-27T22:07:35Z,2026-12-27T23:17:40Z,39,
 SVVA_GND,2014908,3,121.900,2026-12-27T22:06:19Z,2026-12-27T22:07:35Z,2026-12-27T22:21:36Z,9,Valencia Superficie/Ground | AIRAC 2502 | Transponder S on ground/ en tierra
 EGJJ_C_APP,1290789,5,125.205,2026-12-27T22:06:32Z,2026-12-27T22:07:35Z,2026-12-27T22:27:36Z,12,Jersey Control | INITIAL CLIMB AS CHARTED chartfox.org/EGJJ | Submit feedback at vatsim.uk/atcfb?cid=1290789
-EDDS__TWR,1549093,4,118.805,2026-12-27T22:07:41Z,2026-12-27T22:09:36Z,2026-12-28T00:55:46Z,89,Stuttgart Tower | PDC/DCL Datalink [EDDS] - Pilotbriefing vats.im/edds | You have feedback? Submit it! feedback.vatger.de
+EDDS__TWR,1549093,4,118.805,2026-12-27T22:07:41Z,2026-12-27T22:09:36Z,2026-12-28T00:59:48Z,92,Stuttgart Tower | PDC/DCL Datalink [EDDS] - Pilotbriefing vats.im/edds | You have feedback? Submit it! feedback.vatger.de
 ASE_DEL,1873493,2,123.750,2026-12-27T22:08:13Z,2026-12-27T22:09:36Z,2026-12-28T00:21:44Z,71,
 DC_32_CTR,1278153,6,133.725,2026-12-27T22:08:24Z,2026-12-27T22:09:36Z,2026-12-27T23:09:40Z,33,I do not control KPHL
 SBWJ_APP,1581829,5,120.550,2026-12-27T22:09:14Z,2026-12-27T22:09:36Z,2026-12-27T23:29:40Z,43,Controle Rio / Rio Control | Charts in aisweb.decea.mil.br | Submit your feedback to my ATC service in vats.im/brz/feedback
@@ -11322,15 +11322,15 @@ LAS_E_TWR,1674283,4,119.900,2026-12-27T22:14:25Z,2026-12-27T22:15:36Z,2026-12-27
 MIA_N_GND,1681670,3,121.800,2026-12-27T22:16:19Z,2026-12-27T22:17:36Z,2026-12-28T00:17:44Z,65,
 ATL_DEL,1639277,2,118.100,2026-12-27T22:18:24Z,2026-12-27T22:19:36Z,2026-12-27T23:37:42Z,43,"Welcome to Atlanta! How is my controlling? https //www.ztlartcc.org/feedback/new | Please read/listen to entire PDC & ATIS for contact information and ramp information. | MSFS users want Whiskey Loop? ImagineSim's KATL scenery now includes Taxiway W around apch end of 9L! (not affiliated with ImagineSim) | Link for Standard Taxi Route Names - ztlartcc.org/pdf/ATL_Standard_Coded_Taxi_Routes.pdf | If I do not answer right away, I am not ignoring you. Frequency Priorities 1 - Acft taking off or landing, 2 - Acft actively taxiing, 3 - Acft on ramp, 4 - Acft at gate"
 LROP_APP,1759334,5,119.415,2026-12-27T22:19:25Z,2026-12-27T22:21:36Z,2026-12-27T23:33:42Z,40,Bucharest Approach | SOLO | Let me know how I did! vats.im/ro/atcfb | PDC [LROP]
-ATL_1_APP,1820960,5,134.725,2026-12-27T22:19:52Z,2026-12-27T22:21:36Z,2026-12-28T00:55:46Z,83,
+ATL_1_APP,1820960,5,134.725,2026-12-27T22:19:52Z,2026-12-27T22:21:36Z,2026-12-28T01:11:48Z,92,
 SVMC_APP,2057811,5,119.700,2026-12-27T22:21:43Z,2026-12-27T22:23:36Z,2026-12-27T22:25:36Z,2,Maracaibo Aproximacion/Approach | ATC AT SVZM | feedback twitter.com/vatsimve
 BOS_APP,1365310,5,133.000,2026-12-27T22:22:49Z,2026-12-27T22:23:36Z,2026-12-27T23:13:40Z,28,
-ENAT_APP,835974,5,120.405,2026-12-27T22:23:28Z,2026-12-27T22:25:36Z,2026-12-28T00:55:46Z,81,Alta Approach
+ENAT_APP,835974,5,120.405,2026-12-27T22:23:28Z,2026-12-27T22:25:36Z,2026-12-28T01:23:48Z,96,Alta Approach
 SKBO_N_GND,2038643,3,121.800,2026-12-27T22:24:22Z,2026-12-27T22:25:36Z,2026-12-27T23:35:42Z,39,"El Dorado Ground | Welcome to VATCOL, Say your Position and ATIS On Board on Initial Contact | Leave your Feedback on www.vatcol.org/public/feedback"
 LEMG_TWR,1358012,4,118.155,2026-12-27T22:26:02Z,2026-12-27T22:27:36Z,2026-12-27T23:47:42Z,44,Málaga Tower - DCL [LEMG] | Report your TOBT at vats.im/vdgs - Squawk C mode on ground | Charts at chartfox.org/LEMG - We love feedback! vats.im/es-feedback
 ASE_TWR,1805295,4,118.850,2026-12-27T22:26:22Z,2026-12-27T22:27:36Z,2026-12-28T00:27:46Z,66,"Callsign ""Aspen Tower"" | Welcome to Aspen and thanks for flying! | Expect to pass within waving distance of other pilots | Feedback is GREATLY appreciated https //zdvartcc.org/feedback?cid=1805295"
 HJJJ_GND,1726610,3,121.900,2026-12-27T22:26:23Z,2026-12-27T22:27:36Z,2026-12-27T22:35:38Z,6,"""Juba Ground"" | ENZO PAOLO TURCHI"
-SEQM_TWR,1972407,4,118.350,2026-12-27T22:26:27Z,2026-12-27T22:27:36Z,2026-12-28T00:55:46Z,80,Solo Validation -> https //vatsur.org/web/roster?id=ECU
+SEQM_TWR,1972407,4,118.350,2026-12-27T22:26:27Z,2026-12-27T22:27:36Z,2026-12-28T01:03:48Z,85,Solo Validation -> https //vatsur.org/web/roster?id=ECU
 MIA_D_DEP,1275389,5,126.850,2026-12-27T22:26:37Z,2026-12-27T22:27:36Z,2026-12-27T22:49:38Z,13,
 SVMC_APP,2057811,5,119.700,2026-12-27T22:27:09Z,2026-12-27T22:27:36Z,2026-12-27T22:55:38Z,16,Maracaibo Aproximacion/Approach | AIRAC 2502 | feedback twitter.com/vatsimve
 ALW_TWR,1677919,4,118.500,2026-12-27T22:27:36Z,2026-12-27T22:29:36Z,2026-12-27T23:31:42Z,35,"No radar, no ATIS, just vibes. | VFR encouraged! | Feedback is love, feedback is life | https //zseartcc.org/feedback | Walla Walla Scenery from BullfrogSim | https //flightsim.to/file/71205/kalw-walla-walla-regional-airport"
@@ -11342,111 +11342,132 @@ EDLI_I_TWR,1842161,4,118.355,2026-12-27T22:32:17Z,2026-12-27T22:33:36Z,2026-12-2
 MCO_W_RMP,816206,3,134.300,2026-12-27T22:34:22Z,2026-12-27T22:35:36Z,2026-12-27T22:45:38Z,7,
 OAK_TWR,1644708,4,127.200,2026-12-27T22:39:09Z,2026-12-27T22:39:38Z,2026-12-28T00:23:44Z,56,new controller
 ENBR_GND,1570746,3,121.905,2026-12-27T22:40:04Z,2026-12-27T22:41:38Z,2026-12-27T22:47:38Z,4,Flesland Ground - PDC avail (ENBR) | Feedback welcome at vatsca.org/feedback | CDM in use - see vats.im/vdgs - Pilot briefing - vatsca.org/ENBR
-IND_83_CTR,1892512,6,128.225,2026-12-27T22:40:28Z,2026-12-27T22:41:38Z,2026-12-28T00:55:46Z,72,Indy Center
+IND_83_CTR,1892512,6,128.225,2026-12-27T22:40:28Z,2026-12-27T22:41:38Z,2026-12-28T01:23:48Z,87,Indy Center
 SVZM_E_CTR,1693438,6,128.100,2026-12-27T22:41:45Z,2026-12-27T22:43:38Z,2026-12-28T00:11:44Z,48,Maiquetia CENTRO/CENTER Sector East | AIRAC 2502 | feedback twitter.com/vatsimve
 ATL_1_TWR,1599990,4,119.100,2026-12-27T22:41:53Z,2026-12-27T22:43:38Z,2026-12-27T22:57:38Z,8,
-SVMI_APP,1337047,5,120.100,2026-12-27T22:41:56Z,2026-12-27T22:43:38Z,2026-12-28T00:55:46Z,71,Maiquetia Aproximacion/Approach | AIRAC 2502 | feedback twitter.com/vatsimve
-MDT_TWR,1992925,4,124.800,2026-12-27T22:43:13Z,2026-12-27T22:43:38Z,2026-12-28T00:55:46Z,71,
+SVMI_APP,1337047,5,120.100,2026-12-27T22:41:56Z,2026-12-27T22:43:38Z,2026-12-28T00:59:48Z,74,Maiquetia Aproximacion/Approach | AIRAC 2502 | feedback twitter.com/vatsimve
+MDT_TWR,1992925,4,124.800,2026-12-27T22:43:13Z,2026-12-27T22:43:38Z,2026-12-28T01:23:48Z,86,
 ATL_APP,1785058,5,199.998,2026-12-27T22:43:18Z,2026-12-27T22:45:38Z,2026-12-28T00:31:46Z,58,"Welcome to ATL. Coverage for ATL, MCN, CSG, AHN, and all underlying fields | Under the main ""Circle"" and unable to reach me? 126.975 | AUO 118.700 | VFR welcome in the statilites and outters | SFC-14K | Like the service? | https //www.ztlartcc.org/feedback/new"
-SBBS_CTR,1859046,6,134.000,2026-12-27T22:43:19Z,2026-12-27T22:45:38Z,2026-12-28T00:55:46Z,70,Centro Brasilia | Brasilia Center | DCL/CPDLC AVBL LOGIN SBBS | Local info @ vats.im/brz/atc | Charts @ vats.im/brz/charts | ATC Feedback @ vats.im/brz/feedback
-ATL_1_GND,1566297,3,121.900,2026-12-27T22:43:48Z,2026-12-27T22:45:38Z,2026-12-28T00:55:46Z,70,Atlanta Ground | Report Feedback to Starfleet Command | @ztlartcc.org/feedback/new
-ATL_2_APP,1924047,5,133.475,2026-12-27T22:44:01Z,2026-12-27T22:45:38Z,2026-12-28T00:55:46Z,70,"Atlanta Departure and Satellite | Controlling all SAT fields under A80 | AHN, CSG, MCN"
+SBBS_CTR,1859046,6,134.000,2026-12-27T22:43:19Z,2026-12-27T22:45:38Z,2026-12-28T01:11:48Z,79,Centro Brasilia | Brasilia Center | DCL/CPDLC AVBL LOGIN SBBS | Local info @ vats.im/brz/atc | Charts @ vats.im/brz/charts | ATC Feedback @ vats.im/brz/feedback
+ATL_1_GND,1566297,3,121.900,2026-12-27T22:43:48Z,2026-12-27T22:45:38Z,2026-12-28T01:23:48Z,85,Atlanta Ground | Report Feedback to Starfleet Command | @ztlartcc.org/feedback/new
+ATL_2_APP,1924047,5,133.475,2026-12-27T22:44:01Z,2026-12-27T22:45:38Z,2026-12-28T01:23:48Z,85,"Atlanta Departure and Satellite | Controlling all SAT fields under A80 | AHN, CSG, MCN"
 TPA_1_TWR,1374895,4,119.500,2026-12-27T22:44:21Z,2026-12-27T22:45:38Z,2026-12-27T23:19:40Z,19,Tampa Tower | Feedback? https //zmaartcc.net/feedback
-MIA_D1_DEP,1625507,5,126.850,2026-12-27T22:45:54Z,2026-12-27T22:47:38Z,2026-12-28T00:55:46Z,69,
-ATL_1_CTR,1621187,6,125.575,2026-12-27T22:47:02Z,2026-12-27T22:47:38Z,2026-12-28T00:55:46Z,69,Atlanta Center | https //www.ztlartcc.org/feedback/new
+MIA_D1_DEP,1625507,5,126.850,2026-12-27T22:45:54Z,2026-12-27T22:47:38Z,2026-12-28T00:59:48Z,72,
+ATL_1_CTR,1621187,6,125.575,2026-12-27T22:47:02Z,2026-12-27T22:47:38Z,2026-12-28T01:23:48Z,84,Atlanta Center | https //www.ztlartcc.org/feedback/new
 ATL_2_CTR,1350969,6,132.975,2026-12-27T22:50:24Z,2026-12-27T22:51:38Z,2026-12-28T00:39:46Z,59,CPDLC [KUSA] | vCCS in use
 EGJJ_C_APP,1290789,5,125.205,2026-12-27T22:51:06Z,2026-12-27T22:51:38Z,2026-12-27T22:57:38Z,4,Jersey Control | INITIAL CLIMB AS CHARTED chartfox.org/EGJJ | Submit feedback at vatsim.uk/atcfb?cid=1290789
-MEM_22_CTR,1634627,6,132.550,2026-12-27T22:53:54Z,2026-12-27T22:55:38Z,2026-12-28T00:55:46Z,65,Memphis Centre | CPDLC [KUSA]
-SLC_44_CTR,851521,6,125.575,2026-12-27T22:54:55Z,2026-12-27T22:55:38Z,2026-12-28T00:55:46Z,65,CWSU Meteorologist. | Feedback? https //zlcartcc.org/feedback
+MEM_22_CTR,1634627,6,132.550,2026-12-27T22:53:54Z,2026-12-27T22:55:38Z,2026-12-28T01:23:48Z,80,Memphis Centre | CPDLC [KUSA]
+SLC_44_CTR,851521,6,125.575,2026-12-27T22:54:55Z,2026-12-27T22:55:38Z,2026-12-28T01:05:48Z,71,CWSU Meteorologist. | Feedback? https //zlcartcc.org/feedback
 SVMC_APP,2057811,5,119.700,2026-12-27T22:56:12Z,2026-12-27T22:57:38Z,2026-12-27T23:03:40Z,5,Maracaibo Aproximacion/Approach | AIRAC 2502 | feedback twitter.com/vatsimve
-ATL_TWR,1885711,4,119.100,2026-12-27T22:56:20Z,2026-12-27T22:57:38Z,2026-12-28T00:55:46Z,64,
+ATL_TWR,1885711,4,119.100,2026-12-27T22:56:20Z,2026-12-27T22:57:38Z,2026-12-28T01:21:48Z,78,
 DC_321_CTR,1621075,6,126.875,2026-12-27T22:57:47Z,2026-12-27T22:59:38Z,2026-12-28T00:43:46Z,57,Washington Center (ZDC) | Feedback? vzdc.org/feedback/new
 ATL_1_TWR,1599990,4,119.300,2026-12-27T22:58:30Z,2026-12-27T22:59:38Z,2026-12-28T00:37:46Z,54,
 EGJJ_C_APP,1290789,5,125.205,2026-12-27T22:59:04Z,2026-12-27T23:01:38Z,2026-12-27T23:23:40Z,13,Jersey Control | INITIAL CLIMB AS CHARTED chartfox.org/EGJJ | Submit feedback at vatsim.uk/atcfb?cid=1290789
-BHM_GND,1557693,3,121.700,2026-12-27T22:59:31Z,2026-12-27T23:01:38Z,2026-12-28T00:55:46Z,62,
+BHM_GND,1557693,3,121.700,2026-12-27T22:59:31Z,2026-12-27T23:01:38Z,2026-12-28T01:17:48Z,74,
 UNKL_GND,1977368,3,121.900,2026-12-27T22:59:37Z,2026-12-27T23:01:38Z,2026-12-27T23:21:40Z,12,Krasnoyarsk Ground | Set Squawk Mode C when moving | https //siberia.vatrus.info/discord
 ASE_GND,1578567,3,121.900,2026-12-27T23:00:26Z,2026-12-27T23:01:38Z,2026-12-27T23:55:42Z,30,Welcome to Aspen! | Call for push on to A from spots 1-8! | Like my controlling? Let my bosses know! https //zdvartcc.org/feedback?cid=1578567 | Thanks for flying Aspen!!
-EDDG_TWR,1943989,4,129.805,2026-12-27T23:02:04Z,2026-12-27T23:03:38Z,2026-12-28T00:55:46Z,61,Muenster Tower | PDC/DCL Datalink [EDDG] - Pilotbriefing vats.im/eddg | You have feedback? Submit it! feedback.vatger.de
+EDDG_TWR,1943989,4,129.805,2026-12-27T23:02:04Z,2026-12-27T23:03:38Z,2026-12-28T00:59:48Z,64,Muenster Tower | PDC/DCL Datalink [EDDG] - Pilotbriefing vats.im/eddg | You have feedback? Submit it! feedback.vatger.de
 SVMC_APP,2057811,5,119.700,2026-12-27T23:03:46Z,2026-12-27T23:05:40Z,2026-12-28T00:11:44Z,36,Maracaibo Aproximacion/Approach | AIRAC 2502 | feedback twitter.com/vatsimve
 DC_322_CTR,1380859,6,126.875,2026-12-27T23:04:40Z,2026-12-27T23:05:40Z,2026-12-28T00:41:46Z,52,
 MIA_DEL,1666096,2,135.350,2026-12-27T23:04:57Z,2026-12-27T23:05:40Z,2026-12-27T23:21:40Z,9,PUSH IS AT PILOTS OWN RISK UNLESS ONTO AN ACTIVE TAXIWAY!! | Your initial call is your radio check
-SEA_16_CTR,1760906,6,135.450,2026-12-27T23:09:26Z,2026-12-27T23:11:40Z,2026-12-28T00:55:46Z,56,Feedback Welcome - https //zseartcc.org/feedback/
-PCT_APP,1278153,5,119.850,2026-12-27T23:09:49Z,2026-12-27T23:11:40Z,2026-12-28T00:55:46Z,56,
+SEA_16_CTR,1760906,6,135.450,2026-12-27T23:09:26Z,2026-12-27T23:11:40Z,2026-12-28T01:23:48Z,71,Feedback Welcome - https //zseartcc.org/feedback/
+PCT_APP,1278153,5,119.850,2026-12-27T23:09:49Z,2026-12-27T23:11:40Z,2026-12-28T01:23:48Z,71,
 ZSPD_GND,1881995,3,121.700,2026-12-27T23:11:41Z,2026-12-27T23:13:40Z,2026-12-28T00:19:44Z,36,Pudong Ground DCL IS AVBL | Check your FPL -> vatprc.net/flights | China METRIC RVSM in use -> vats.im/rvsm-china | Feedback -> feedback(at)vatprc.net
-LON_SC_CTR,1240411,6,132.605,2026-12-27T23:13:33Z,2026-12-27T23:15:40Z,2026-12-28T00:55:46Z,54,London Control | CPDLC/PDC [LOSC] | Check top-down and coverage at vatglasses.uk/ukireland | Submit feedback at vatsim.uk/atcfb?cid=1240411
-NAT_FSS,1809927,1,131.900,2026-12-27T23:13:49Z,2026-12-27T23:15:40Z,2026-12-28T00:55:46Z,54,"""Shanwick Radio"" or ""Gander Radio"" | CPDLC (NATX) | Oceanic clearance (RCL) is required 30 mins prior to entering Oceanic Airspace. | Oceanic clearance available via CPDLC or nattrak.vatsim.net"
+LON_SC_CTR,1240411,6,132.605,2026-12-27T23:13:33Z,2026-12-27T23:15:40Z,2026-12-28T01:15:48Z,65,London Control | CPDLC/PDC [LOSC] | Check top-down and coverage at vatglasses.uk/ukireland | Submit feedback at vatsim.uk/atcfb?cid=1240411
+NAT_FSS,1809927,1,199.998,2026-12-27T23:13:49Z,2026-12-27T23:15:40Z,2026-12-28T01:01:48Z,58,"""Shanwick Radio"" or ""Gander Radio"" | CPDLC (NATX) | Oceanic clearance (RCL) is required 30 mins prior to entering Oceanic Airspace. | Oceanic clearance available via CPDLC or nattrak.vatsim.net"
 ZSSS_CTR,1327460,6,120.950,2026-12-27T23:15:18Z,2026-12-27T23:17:40Z,2026-12-27T23:53:42Z,20,"Shanghai Control DCL IS AVBL | Covering [SHC 132.625, SHE 120.75, SHS 128.35, SHW 132.4] | Check your FPL -> vatprc.net/flights | China METRIC RVSM in use -> vats.im/rvsm-china | Call me on the correct frequency -> map.vatsim.net"
-MCO_E_APP,1697197,5,124.800,2026-12-27T23:17:07Z,2026-12-27T23:17:40Z,2026-12-28T00:55:46Z,53,F11 - Central Florida Tracon | They feed me if you leave good feedback https //zjxartcc.org/feedback/new | I do not control LAL
-JAX_66_CTR,1487925,6,127.875,2026-12-27T23:17:08Z,2026-12-27T23:17:40Z,2026-12-28T00:55:46Z,53,Welcome to weather land! | I control F11 TRACON. I do not control TPA. | Feedback https //zjxartcc.org/feedback/new | CPDLC KUSA En Route Services Only
+MCO_E_APP,1697197,5,124.800,2026-12-27T23:17:07Z,2026-12-27T23:17:40Z,2026-12-28T01:23:48Z,68,F11 - Central Florida Tracon | They feed me if you leave good feedback https //zjxartcc.org/feedback/new | I do not control LAL
+JAX_66_CTR,1487925,6,127.875,2026-12-27T23:17:08Z,2026-12-27T23:17:40Z,2026-12-28T01:13:48Z,63,Welcome to weather land! | I control F11 TRACON. I do not control TPA. | Feedback https //zjxartcc.org/feedback/new | CPDLC KUSA En Route Services Only
 LIPZ_TWR,1705344,4,120.200,2026-12-27T23:18:50Z,2026-12-27T23:19:40Z,2026-12-27T23:25:40Z,4,Venezia Tower | Report your TOBT at vats.im/vdgs | Feedback helps us get better! Submit yours at vats.im/it/feedback
 MIA_1_DEL,1374895,2,135.350,2026-12-27T23:21:45Z,2026-12-27T23:23:40Z,2026-12-28T00:17:44Z,30,Miami Clearance Delivery | Feedback? https //zmaartcc.net/feedback
 MIA_3_RMP,1666096,3,130.500,2026-12-27T23:22:05Z,2026-12-27T23:23:40Z,2026-12-28T00:15:44Z,29,Your initial call is your radio check
 SY_GND,1877432,3,121.700,2026-12-27T23:23:07Z,2026-12-27T23:23:40Z,2026-12-28T00:31:46Z,38,"Sydney Ground | ATIS available on 118.55 | PDC YSSY | Airspace, Charts, Tools - vats.im/pac/tools | Pilot Procedures - vats.im/pac/pilot | ATC Feedback - vats.im/pac/helpdesk"
-MCO_W_RMP,1690734,3,134.300,2026-12-27T23:24:33Z,2026-12-27T23:25:40Z,2026-12-28T00:55:46Z,49,"Taxiways between the runways are controlled by tower, not ground."
-EDDM_N_TWR,1688348,4,118.705,2026-12-27T23:25:56Z,2026-12-27T23:27:40Z,2026-12-28T00:55:46Z,48,Muenchen Tower - DCL [EDDM] | Briefing at vats.im/eddm | We <3 feedback.vatger.de
+MCO_W_RMP,1690734,3,134.300,2026-12-27T23:24:33Z,2026-12-27T23:25:40Z,2026-12-28T01:23:48Z,64,"Taxiways between the runways are controlled by tower, not ground."
+EDDM_N_TWR,1688348,4,118.705,2026-12-27T23:25:56Z,2026-12-27T23:27:40Z,2026-12-28T01:23:48Z,63,Muenchen Tower - DCL [EDDM] | Briefing at vats.im/eddm | We <3 feedback.vatger.de
 EGJJ_C_APP,1290789,5,125.205,2026-12-27T23:26:29Z,2026-12-27T23:27:40Z,2026-12-27T23:53:42Z,15,Jersey Control | INITIAL CLIMB AS CHARTED chartfox.org/EGJJ | Submit feedback at vatsim.uk/atcfb?cid=1290789
 SACO_APP,1750930,5,119.100,2026-12-27T23:27:40Z,2026-12-27T23:29:40Z,2026-12-28T00:33:46Z,36,"""Cordoba Control"" | TMA with Surveillance Radar up to FL245 | Feedback https //vatsim.ar/feedback"
-SEFG_CTR,1032920,6,128.300,2026-12-27T23:28:59Z,2026-12-27T23:29:40Z,2026-12-28T00:55:46Z,47,
-DC_12_CTR,820279,6,126.875,2026-12-27T23:29:38Z,2026-12-27T23:31:40Z,2026-12-28T00:55:46Z,46,Washington Center() | Feedback? vzdc.org/feedback/new
-DCA_GND,1976810,3,121.700,2026-12-27T23:32:13Z,2026-12-27T23:33:42Z,2026-12-28T00:55:46Z,44,Washington Ground | Feedback? vzdc.org/feedback/new
-MCO_E1_APP,1209660,5,199.998,2026-12-27T23:35:32Z,2026-12-27T23:37:42Z,2026-12-28T00:55:46Z,42,"Orlando Approach | Coverage MCO, ORL, SFB, MLB, ISM, LEE COF, XMR, TIX, TTS. | Expect arrival runway assignment on initial contact. Check ATIS. | Feedback www.zjxartcc.org/feedback/new"
-ATL_DEL,1639277,2,118.100,2026-12-27T23:38:03Z,2026-12-27T23:39:42Z,2026-12-28T00:55:46Z,41,"Welcome to Atlanta! How is my controlling? https //www.ztlartcc.org/feedback/new | Please read/listen to entire PDC & ATIS for contact information and ramp information. | MSFS users want Whiskey Loop? ImagineSim's KATL scenery now includes Taxiway W around apch end of 9L! (not affiliated with ImagineSim) | Link for Standard Taxi Route Names - ztlartcc.org/pdf/ATL_Standard_Coded_Taxi_Routes.pdf | If I do not answer right away, I am not ignoring you. Frequency Priorities 1 - Acft taking off or landing, 2 - Acft actively taxiing, 3 - Acft on ramp, 4 - Acft at gate"
+SEFG_CTR,1032920,6,128.300,2026-12-27T23:28:59Z,2026-12-27T23:29:40Z,2026-12-28T01:01:48Z,51,
+DC_12_CTR,820279,6,126.875,2026-12-27T23:29:38Z,2026-12-27T23:31:40Z,2026-12-28T01:23:48Z,61,Washington Center() | Feedback? vzdc.org/feedback/new
+DCA_GND,1976810,3,121.700,2026-12-27T23:32:13Z,2026-12-27T23:33:42Z,2026-12-28T01:23:48Z,59,Washington Ground | Feedback? vzdc.org/feedback/new
+MCO_E1_APP,1209660,5,199.998,2026-12-27T23:35:32Z,2026-12-27T23:37:42Z,2026-12-28T01:05:48Z,48,"Orlando Approach | Coverage MCO, ORL, SFB, MLB, ISM, LEE COF, XMR, TIX, TTS. | Expect arrival runway assignment on initial contact. Check ATIS. | Feedback www.zjxartcc.org/feedback/new"
+ATL_DEL,1639277,2,118.100,2026-12-27T23:38:03Z,2026-12-27T23:39:42Z,2026-12-28T01:19:48Z,54,"Welcome to Atlanta! How is my controlling? https //www.ztlartcc.org/feedback/new | Please read/listen to entire PDC & ATIS for contact information and ramp information. | MSFS users want Whiskey Loop? ImagineSim's KATL scenery now includes Taxiway W around apch end of 9L! (not affiliated with ImagineSim) | Link for Standard Taxi Route Names - ztlartcc.org/pdf/ATL_Standard_Coded_Taxi_Routes.pdf | If I do not answer right away, I am not ignoring you. Frequency Priorities 1 - Acft taking off or landing, 2 - Acft actively taxiing, 3 - Acft on ramp, 4 - Acft at gate"
 TPA_TWR,1828769,4,199.998,2026-12-27T23:40:22Z,2026-12-27T23:41:42Z,2026-12-27T23:41:42Z,1,"""Tampa Tower"" @ KTPA | Push is at your own risk for the passenger terminals, G is not controlled and is part of the ramp. | VFR is welcome and appreciated. Come fly out! | Feedback? https //zmaartcc.net/feedback"
 MSY_GND,1600662,3,121.900,2026-12-27T23:41:23Z,2026-12-27T23:43:42Z,2026-12-28T00:51:46Z,37,
 CLT_APP,1106440,5,120.500,2026-12-27T23:42:01Z,2026-12-27T23:43:42Z,2026-12-28T00:51:46Z,37,Charlotte Approach
-SKBO_APP,845775,5,119.500,2026-12-27T23:43:28Z,2026-12-27T23:45:42Z,2026-12-28T00:55:46Z,38,"Bogota Approach | Welcome to VATCOL, Leave your Feedback here | www.vatcol.org/public/feedback"
+SKBO_APP,845775,5,119.500,2026-12-27T23:43:28Z,2026-12-27T23:45:42Z,2026-12-28T01:23:48Z,53,"Bogota Approach | Welcome to VATCOL, Leave your Feedback here | www.vatcol.org/public/feedback"
 EDAR_I_TWR,1943979,4,118.630,2026-12-27T23:46:54Z,2026-12-27T23:47:42Z,2026-12-27T23:51:42Z,3,Piste 29 | We <3 feedback.vatger.de
 EGKK_APP,1345768,5,199.998,2026-12-27T23:49:35Z,2026-12-27T23:51:42Z,2026-12-27T23:51:42Z,1,Gatwick Director | INITIAL CLIMB AS CHARTED chartfox.org/EGKK | Submit feedback at vatsim.uk/atcfb?cid=1345768
 CHI_Z_APP,1223848,5,119.000,2026-12-27T23:51:24Z,2026-12-27T23:53:42Z,2026-12-28T00:25:44Z,18,vCCS
-ZSSS_CTR,1327460,6,120.950,2026-12-27T23:53:42Z,2026-12-27T23:55:42Z,2026-12-28T00:55:46Z,33,"Shanghai Control | Covering [SHC 132.625, SHE 120.75, SHS 128.35, SHW 132.4] | Check your FPL -> vatprc.net/flights | China METRIC RVSM in use -> vats.im/rvsm-china | Call me on the correct frequency -> map.vatsim.net"
-PDX_GND,1903526,3,121.900,2026-12-27T23:54:27Z,2026-12-27T23:55:42Z,2026-12-28T00:55:46Z,33,
+ZSSS_CTR,1327460,6,120.950,2026-12-27T23:53:42Z,2026-12-27T23:55:42Z,2026-12-28T01:15:48Z,44,"Shanghai Control | Covering [SHC 132.625, SHE 120.75, SHS 128.35, SHW 132.4] | Check your FPL -> vatprc.net/flights | China METRIC RVSM in use -> vats.im/rvsm-china | Call me on the correct frequency -> map.vatsim.net"
+PDX_GND,1903526,3,121.900,2026-12-27T23:54:27Z,2026-12-27T23:55:42Z,2026-12-28T01:23:48Z,48,
 SMF_GND,1967172,3,121.700,2026-12-27T23:57:44Z,2026-12-27T23:59:42Z,2026-12-28T00:01:44Z,3,- Capitol Ground | - Call with ATIS | - Feedback https //oakartcc.org/pilots/feedback
 OAK_DEL,1967172,2,121.100,2026-12-28T00:03:07Z,2026-12-28T00:03:44Z,2026-12-28T00:33:46Z,17,- Oakland Clearence | - Feedback? https //oakartcc.org/pilots/feedback
 ATL_CTR,1595535,6,132.975,2026-12-28T00:05:07Z,2026-12-28T00:05:44Z,2026-12-28T00:13:44Z,5,CPDLC KUSA
-SY_TWR,1916748,4,120.500,2026-12-28T00:07:40Z,2026-12-28T00:09:44Z,2026-12-28T00:55:46Z,25,"Sydney Tower | ATIS available on 118.55 | PDC YSSY | Airspace, Charts, Tools - vats.im/pac/tools | Pilot Procedures - vats.im/pac/pilot | ATC Feedback - vats.im/pac/helpdesk"
+SY_TWR,1916748,4,120.500,2026-12-28T00:07:40Z,2026-12-28T00:09:44Z,2026-12-28T01:21:48Z,39,"Sydney Tower | ATIS available on 118.55 | PDC YSSY | Airspace, Charts, Tools - vats.im/pac/tools | Pilot Procedures - vats.im/pac/pilot | ATC Feedback - vats.im/pac/helpdesk"
 VECF_UAC_CTR,1715782,6,119.275,2026-12-28T00:07:44Z,2026-12-28T00:09:44Z,2026-12-28T00:53:46Z,24,"""Kolkata Radar"" | PDC/CPDLC ""VECF"" | Covering All Overland ACCs up to FL460 | Upper Area Control | Give us Feedback -> indiavacc.org/feedback"
 ML-GUN_CTR,1586992,6,199.998,2026-12-28T00:08:38Z,2026-12-28T00:09:44Z,2026-12-28T00:13:44Z,3,"Melbourne Centre | Airspace, Charts, Tools - vats.im/pac/tools | Pilot Procedures - vats.im/pac/pilot | ATC Feedback - vats.im/pac/helpdesk"
-RDU_DEL,1935875,2,120.100,2026-12-28T00:12:38Z,2026-12-28T00:13:44Z,2026-12-28T00:55:46Z,23,I love feedback! (https //vzdc.org/feedback/new)
-CLT_GND,1446329,3,121.900,2026-12-28T00:13:39Z,2026-12-28T00:15:44Z,2026-12-28T00:55:46Z,22,
-SVZM_E_CTR,2057811,6,128.100,2026-12-28T00:13:50Z,2026-12-28T00:15:44Z,2026-12-28T00:55:46Z,22,Maiquetia CENTRO/CENTER Sector East | ATC AT SVZM | SOLO VERIFICATION
-ATL_3_APP,1595535,5,127.250,2026-12-28T00:13:53Z,2026-12-28T00:15:44Z,2026-12-28T00:55:46Z,22,
-ATL_4_APP,1259390,5,124.600,2026-12-28T00:16:03Z,2026-12-28T00:17:44Z,2026-12-28T00:55:46Z,21,Atlanta Approach | AHN 132.47 MCN 124.2 CSG 125.5 | Remote C/D frequencies monitored | What's the good word? www.ztlartcc.org/feedback/new
+RDU_DEL,1935875,2,120.100,2026-12-28T00:12:38Z,2026-12-28T00:13:44Z,2026-12-28T01:23:48Z,38,I love feedback! (https //vzdc.org/feedback/new)
+CLT_GND,1446329,3,121.900,2026-12-28T00:13:39Z,2026-12-28T00:15:44Z,2026-12-28T01:23:48Z,37,
+SVZM_E_CTR,2057811,6,128.100,2026-12-28T00:13:50Z,2026-12-28T00:15:44Z,2026-12-28T01:23:48Z,37,Maiquetia CENTRO/CENTER Sector East | ATC AT SVZM | SOLO VERIFICATION
+ATL_3_APP,1595535,5,127.250,2026-12-28T00:13:53Z,2026-12-28T00:15:44Z,2026-12-28T01:23:48Z,37,
+ATL_4_APP,1259390,5,124.600,2026-12-28T00:16:03Z,2026-12-28T00:17:44Z,2026-12-28T01:23:48Z,36,Atlanta Approach | AHN 132.47 MCN 124.2 CSG 125.5 | Remote C/D frequencies monitored | What's the good word? www.ztlartcc.org/feedback/new
 ATL_TMU,1712777,6,199.998,2026-12-28T00:17:22Z,2026-12-28T00:17:44Z,2026-12-28T00:25:44Z,5,
-ML-GUN_CTR,1586992,6,133.150,2026-12-28T00:17:42Z,2026-12-28T00:19:44Z,2026-12-28T00:55:46Z,20,"Melbourne Centre | Airspace, Charts, Tools - vats.im/pac/tools | Pilot Procedures - vats.im/pac/pilot | ATC Feedback - vats.im/pac/helpdesk | Extending SNO 124.0, BLA 132.2, ARL 130.9, MUN 132.6 and HUO 122.6"
-SEA_E_TWR,1525628,4,119.900,2026-12-28T00:19:41Z,2026-12-28T00:21:44Z,2026-12-28T00:55:46Z,19,"Ramp control is in effect, call for push. | See https //bit.ly/sea-ramp for ramp information. | Streaming (sometimes) https //www.twitch.tv/snohorules | Feedback https //zseartcc.org/feedback"
+ML-GUN_CTR,1586992,6,133.150,2026-12-28T00:17:42Z,2026-12-28T00:19:44Z,2026-12-28T01:23:48Z,35,"Melbourne Centre | Airspace, Charts, Tools - vats.im/pac/tools | Pilot Procedures - vats.im/pac/pilot | ATC Feedback - vats.im/pac/helpdesk | Extending SNO 124.0, BLA 132.2, ARL 130.9, MUN 132.6, MNN 130.1, HUO 122.6 and INL 134.2"
+SEA_E_TWR,1525628,4,119.900,2026-12-28T00:19:41Z,2026-12-28T00:21:44Z,2026-12-28T01:23:48Z,34,"Ramp control is in effect, call for push. | See https //bit.ly/sea-ramp for ramp information. | Streaming (sometimes) https //www.twitch.tv/snohorules | Feedback https //zseartcc.org/feedback"
 ATL_CTR,1459978,6,125.625,2026-12-28T00:20:38Z,2026-12-28T00:21:44Z,2026-12-28T00:37:46Z,10,Atlanta Center (located in Atlanta)
 ZSPD_GND,1881995,3,121.700,2026-12-28T00:22:05Z,2026-12-28T00:23:44Z,2026-12-28T00:29:46Z,5,Pudong Ground | Check your FPL -> vatprc.net/flights | China METRIC RVSM in use -> vats.im/rvsm-china | Feedback -> feedback(at)vatprc.net
-DCA_TWR,1841537,4,119.100,2026-12-28T00:22:30Z,2026-12-28T00:23:44Z,2026-12-28T00:55:46Z,18,Washington Tower | Squawk mode C prior to calling for push/taxi | Feedback? vzdc.org/feedback/new
+DCA_TWR,1841537,4,119.100,2026-12-28T00:22:30Z,2026-12-28T00:23:44Z,2026-12-28T01:23:48Z,33,Washington Tower | Squawk mode C prior to calling for push/taxi | Feedback? vzdc.org/feedback/new
 DEN_17_CTR,1524033,6,199.998,2026-12-28T00:22:31Z,2026-12-28T00:23:44Z,2026-12-28T00:23:44Z,1,"Controlling DEN, GJT, PUB, ASE, COS, CYS, CPR, RCA"
-MCO_W1_TWR,1551411,4,124.300,2026-12-28T00:22:34Z,2026-12-28T00:23:44Z,2026-12-28T00:55:46Z,18,
-EDDC_TWR,1444078,4,122.930,2026-12-28T00:26:52Z,2026-12-28T00:27:44Z,2026-12-28T00:55:46Z,16,Dresden Tower | We <3 feedback.vatger.de
-SLC_C_TWR,1930151,4,119.050,2026-12-28T00:26:58Z,2026-12-28T00:27:44Z,2026-12-28T00:55:46Z,16,Welcome To The Salt Lake City Airport | If i dont awnser right away im not ignoring you i may be a little bit busy and will always get back to you | Hows my driving? zlcartcc.org/feedback | Ramp Is Controlled Call For Push
-ATL_5_APP,1015125,5,135.325,2026-12-28T00:29:05Z,2026-12-28T00:29:46Z,2026-12-28T00:55:46Z,14,
-JAX_GND,1812993,3,121.900,2026-12-28T00:29:09Z,2026-12-28T00:29:46Z,2026-12-28T00:55:46Z,14,
+MCO_W1_TWR,1551411,4,124.300,2026-12-28T00:22:34Z,2026-12-28T00:23:44Z,2026-12-28T01:01:48Z,22,
+EDDC_TWR,1444078,4,122.930,2026-12-28T00:26:52Z,2026-12-28T00:27:44Z,2026-12-28T01:09:48Z,24,Dresden Tower | We <3 feedback.vatger.de
+SLC_C_TWR,1930151,4,119.050,2026-12-28T00:26:58Z,2026-12-28T00:27:44Z,2026-12-28T01:19:48Z,29,Welcome To The Salt Lake City Airport | If i dont awnser right away im not ignoring you i may be a little bit busy and will always get back to you | Hows my driving? zlcartcc.org/feedback | Ramp Is Controlled Call For Push
+ATL_5_APP,1015125,5,135.325,2026-12-28T00:29:05Z,2026-12-28T00:29:46Z,2026-12-28T01:23:48Z,29,
+JAX_GND,1812993,3,121.900,2026-12-28T00:29:09Z,2026-12-28T00:29:46Z,2026-12-28T01:11:48Z,23,
 ATL_6_APP,1475401,5,199.998,2026-12-28T00:29:21Z,2026-12-28T00:29:46Z,2026-12-28T00:29:46Z,1,
 ATL_TMU,1712777,6,199.998,2026-12-28T00:29:54Z,2026-12-28T00:31:46Z,2026-12-28T00:43:46Z,7,
-OEJD_1_CTR,1543984,6,126.500,2026-12-28T00:29:57Z,2026-12-28T00:31:46Z,2026-12-28T00:55:46Z,13,"""Jeddah Control"" - CPDLC/DCL [OEJD] | Covering the whole Kingdom when local ATC is offline. | Welcome to the Kingdom of Saudi Arabia | Visit vatsimsa.com"
+OEJD_1_CTR,1543984,6,126.500,2026-12-28T00:29:57Z,2026-12-28T00:31:46Z,2026-12-28T01:23:48Z,28,"""Jeddah Control"" - CPDLC/DCL [OEJD] | Covering the whole Kingdom when local ATC is offline. | Welcome to the Kingdom of Saudi Arabia | Visit vatsimsa.com"
 ATL_3_CTR,1475401,6,199.998,2026-12-28T00:31:25Z,2026-12-28T00:31:46Z,2026-12-28T00:31:46Z,1,
-SUEO_CTR,1784321,6,128.500,2026-12-28T00:31:34Z,2026-12-28T00:33:46Z,2026-12-28T00:55:46Z,12,MONTEVIDEO CONTROL - FIR Montevideo Uruguay | **** firmontevideo.org **** | DISCORD https//discord.vatsur.org/
-ATL_6_APP,1475401,5,135.375,2026-12-28T00:32:03Z,2026-12-28T00:33:46Z,2026-12-28T00:55:46Z,12,
+SUEO_CTR,1784321,6,128.500,2026-12-28T00:31:34Z,2026-12-28T00:33:46Z,2026-12-28T01:23:48Z,27,MONTEVIDEO CONTROL - FIR Montevideo Uruguay | **** firmontevideo.org **** | DISCORD https//discord.vatsur.org/
+ATL_6_APP,1475401,5,135.375,2026-12-28T00:32:03Z,2026-12-28T00:33:46Z,2026-12-28T01:23:48Z,27,
 HKG_W_CTR,1538770,6,127.100,2026-12-28T00:32:13Z,2026-12-28T00:33:46Z,2026-12-28T00:37:46Z,3,"""Hong Kong Radar"" | Up to date Charts & Procedures - vathk.com/en/charts/airport | Give feedback on my service - hq.vat-sea.com/atc/feedback"
-ATL_2_TWR,1879770,4,119.300,2026-12-28T00:34:24Z,2026-12-28T00:35:46Z,2026-12-28T00:55:46Z,11,atlanta tower!!
-OAK_TWR,1864396,4,127.200,2026-12-28T00:34:33Z,2026-12-28T00:35:46Z,2026-12-28T00:55:46Z,11,VFR Welcome | Thanks for flying OAK!
-ATL_3_CTR,1421634,6,125.625,2026-12-28T00:35:23Z,2026-12-28T00:35:46Z,2026-12-28T00:55:46Z,11,Who do I call? https //ids.ztlartcc.org/asx/ | https //www.ztlartcc.org/feedback/new | CPDLC Logon- KUSA
-HOU_46_CTR,1579554,6,132.775,2026-12-28T00:36:27Z,2026-12-28T00:37:46Z,2026-12-28T00:55:46Z,10,Howdy! Thanks for flying into ZHU! | Feedback? Leave it here! https //houston.center/feedback | IAH Pilot Briefing - https //houston.center/brief/kiah
-ATL_CTR,1459978,6,132.975,2026-12-28T00:37:39Z,2026-12-28T00:39:46Z,2026-12-28T00:55:46Z,9,Atlanta Center (located in Atlanta)
+ATL_2_TWR,1879770,4,119.300,2026-12-28T00:34:24Z,2026-12-28T00:35:46Z,2026-12-28T01:23:48Z,26,atlanta tower!!
+OAK_TWR,1864396,4,127.200,2026-12-28T00:34:33Z,2026-12-28T00:35:46Z,2026-12-28T01:15:48Z,22,VFR Welcome | Thanks for flying OAK!
+ATL_3_CTR,1421634,6,125.625,2026-12-28T00:35:23Z,2026-12-28T00:35:46Z,2026-12-28T01:21:48Z,25,Who do I call? https //ids.ztlartcc.org/asx/ | https //www.ztlartcc.org/feedback/new | CPDLC Logon- KUSA
+HOU_46_CTR,1579554,6,132.775,2026-12-28T00:36:27Z,2026-12-28T00:37:46Z,2026-12-28T01:23:48Z,25,Howdy! Thanks for flying into ZHU! | Feedback? Leave it here! https //houston.center/feedback | IAH Pilot Briefing - https //houston.center/brief/kiah
+ATL_CTR,1459978,6,132.975,2026-12-28T00:37:39Z,2026-12-28T00:39:46Z,2026-12-28T01:23:48Z,24,Atlanta Center (located in Atlanta)
 ATL_1_TMU,1498044,6,125.550,2026-12-28T00:39:59Z,2026-12-28T00:41:46Z,2026-12-28T00:43:46Z,2,We value your feedback! | www.ztlartcc.org/feedback/new
-ZTL_TMU,1350969,6,125.550,2026-12-28T00:41:02Z,2026-12-28T00:41:46Z,2026-12-28T00:55:46Z,8,CPDLC [KUSA] | vCCS in use
-EDSB_TWR,1620824,4,134.105,2026-12-28T00:41:14Z,2026-12-28T00:41:46Z,2026-12-28T00:55:46Z,8,Baden Tower | PDC/DCL Datalink [EDSB] - Pilotbriefing vats.im/edsb | You have feedback? Submit it! feedback.vatger.de
+ZTL_TMU,1350969,6,125.550,2026-12-28T00:41:02Z,2026-12-28T00:41:46Z,2026-12-28T01:01:48Z,12,CPDLC [KUSA] | vCCS in use
+EDSB_TWR,1620824,4,134.105,2026-12-28T00:41:14Z,2026-12-28T00:41:46Z,2026-12-28T01:19:48Z,21,Baden Tower | PDC/DCL Datalink [EDSB] - Pilotbriefing vats.im/edsb | You have feedback? Submit it! feedback.vatger.de
 SUMU_TWR,1697172,4,118.100,2026-12-28T00:41:19Z,2026-12-28T00:43:46Z,2026-12-28T00:47:46Z,3,CARRASCO TOWER - FIR Montevideo Uruguay | **** firmontevideo.org **** | DISCORD https//discord.vatsur.org/
-PDX_O_TWR,1986457,4,123.775,2026-12-28T00:41:28Z,2026-12-28T00:43:46Z,2026-12-28T00:55:46Z,7,"""Portland Tower"" | Charts at chartfox.org/kpdx"
-MBGT_TWR,1331258,4,118.600,2026-12-28T00:42:38Z,2026-12-28T00:43:46Z,2026-12-28T00:55:46Z,7,McCartney Tower | How's my controlling? Visit nassau.vatcar.net/feedback
+PDX_O_TWR,1986457,4,123.775,2026-12-28T00:41:28Z,2026-12-28T00:43:46Z,2026-12-28T01:23:48Z,22,"""Portland Tower"" | Charts at chartfox.org/kpdx"
+MBGT_TWR,1331258,4,118.600,2026-12-28T00:42:38Z,2026-12-28T00:43:46Z,2026-12-28T01:23:48Z,22,McCartney Tower | How's my controlling? Visit nassau.vatcar.net/feedback
 HKG_W_CTR,1538770,6,127.100,2026-12-28T00:43:51Z,2026-12-28T00:45:46Z,2026-12-28T00:49:46Z,3,"""Hong Kong Radar"" | Up to date Charts & Procedures - vathk.com/en/charts/airport | Give feedback on my service - hq.vat-sea.com/atc/feedback"
-ATL_2_CTR,1498044,6,126.675,2026-12-28T00:44:25Z,2026-12-28T00:45:46Z,2026-12-28T00:55:46Z,6,feedback? ztlartcc.org/feedback/new
-ATL_APP,1712777,5,128.525,2026-12-28T00:44:30Z,2026-12-28T00:45:46Z,2026-12-28T00:55:46Z,6,
+ATL_2_CTR,1498044,6,126.675,2026-12-28T00:44:25Z,2026-12-28T00:45:46Z,2026-12-28T01:23:48Z,21,feedback? ztlartcc.org/feedback/new
+ATL_APP,1712777,5,128.525,2026-12-28T00:44:30Z,2026-12-28T00:45:46Z,2026-12-28T01:23:48Z,21,
 ATL_7_APP,1785058,5,199.998,2026-12-28T00:45:40Z,2026-12-28T00:47:46Z,2026-12-28T00:47:46Z,1,"Welcome to ATL. Coverage for ATL, MCN, CSG, AHN, and all underlying fields | Under the main ""Circle"" and unable to reach me? 126.975 | AUO 118.700 | VFR welcome in the statilites and outters | SFC-14K | Like the service? | https //www.ztlartcc.org/feedback/new"
-OEJN_W_GND,1910849,3,121.600,2026-12-28T00:47:00Z,2026-12-28T00:47:46Z,2026-12-28T00:55:46Z,5,"""Jeddah Ground (West)"" - DCL [OEJN] | Submit TOBT at vats.im/vdgs | Visit vatsimsa.com | We appreciate feedback! Visit vats.im/safeedback"
-LPPT_TWR,1917387,4,118.105,2026-12-28T00:49:19Z,2026-12-28T00:51:46Z,2026-12-28T00:55:46Z,3,Lisboa Tower. DCL LPPT. Report your TOBT at vats.im/vdgs | Squawk Mode C on the ground. For updated charts - charts.portugal-vacc.org/#LPPT | For ATC feedback vats.im/pt_feedback
-HKG_W_CTR,1538770,6,127.100,2026-12-28T00:51:08Z,2026-12-28T00:51:46Z,2026-12-28T00:55:46Z,3,"""Hong Kong Radar"" | Up to date Charts & Procedures - vathk.com/en/charts/airport | Give feedback on my service - hq.vat-sea.com/atc/feedback"
-RDU_E_APP,1494647,5,124.950,2026-12-28T00:53:29Z,2026-12-28T00:55:46Z,2026-12-28T00:55:46Z,1,
-BN_APP,1661865,5,199.998,2026-12-28T00:54:58Z,2026-12-28T00:55:46Z,2026-12-28T00:55:46Z,1,
+OEJN_W_GND,1910849,3,121.600,2026-12-28T00:47:00Z,2026-12-28T00:47:46Z,2026-12-28T01:23:48Z,20,"""Jeddah Ground (West)"" - DCL [OEJN] | Submit TOBT at vats.im/vdgs | Visit vatsimsa.com | We appreciate feedback! Visit vats.im/safeedback"
+LPPT_TWR,1917387,4,118.105,2026-12-28T00:49:19Z,2026-12-28T00:51:46Z,2026-12-28T01:23:48Z,18,Lisboa Tower. DCL LPPT. Report your TOBT at vats.im/vdgs | Squawk Mode C on the ground. For updated charts - charts.portugal-vacc.org/#LPPT | For ATC feedback vats.im/pt_feedback
+HKG_W_CTR,1538770,6,127.100,2026-12-28T00:51:08Z,2026-12-28T00:51:46Z,2026-12-28T01:23:48Z,18,"""Hong Kong Radar"" | Up to date Charts & Procedures - vathk.com/en/charts/airport | Give feedback on my service - hq.vat-sea.com/atc/feedback"
+RDU_E_APP,1494647,5,124.950,2026-12-28T00:53:29Z,2026-12-28T00:55:46Z,2026-12-28T01:23:48Z,16,
+BN_APP,1661865,5,124.700,2026-12-28T00:54:58Z,2026-12-28T00:55:46Z,2026-12-28T01:23:48Z,16,"Brisbane Approach | ATIS available on 125.5 | Airspace, Charts, Tools - vats.im/pac/tools | Pilot Procedures - vats.im/pac/pilot | ATC Feedback - vats.im/pac/helpdesk | Extending BDN 133.45, BAS 125.6, BDS 118.45, SHN 119.5 and BAC 123.5"
+TEB_TWR,2023748,4,119.500,2026-12-28T00:56:22Z,2026-12-28T00:57:48Z,2026-12-28T01:23:48Z,14,Teterboro Tower | Feedback & Socials nyart.cc
+ATL_1_TWR,1785058,4,119.500,2026-12-28T00:56:33Z,2026-12-28T00:57:48Z,2026-12-28T01:23:48Z,14,
+CG_TWR,1617174,4,118.700,2026-12-28T01:00:15Z,2026-12-28T01:01:48Z,2026-12-28T01:07:48Z,4,"Gold Coast Tower | ATIS available on 134.5 | PDC YBCG | Airspace, Charts, Tools - vats.im/pac/tools | Pilot Procedures - vats.im/pac/pilot | ATC Feedback - vats.im/pac/helpdesk"
+ZSPD_GND,1881995,3,199.998,2026-12-28T01:02:35Z,2026-12-28T01:03:48Z,2026-12-28T01:07:48Z,3,Pudong Ground | Check your FPL -> vatprc.net/flights | China METRIC RVSM in use -> vats.im/rvsm-china | Feedback -> feedback(at)vatprc.net
+ATL_7_APP,1350969,5,134.725,2026-12-28T01:03:07Z,2026-12-28T01:03:48Z,2026-12-28T01:23:48Z,11,vCCS in use
+ASIA_W_FSS,1442675,1,199.998,2026-12-28T01:03:17Z,2026-12-28T01:03:48Z,2026-12-28T01:03:48Z,1,
+ISP_GND,1988226,3,135.300,2026-12-28T01:07:11Z,2026-12-28T01:07:48Z,2026-12-28T01:09:48Z,2,hi im long island ground | leave me some spare change at nyartcc.org/feedback
+CG_TWR,1617174,4,118.700,2026-12-28T01:08:37Z,2026-12-28T01:09:48Z,2026-12-28T01:23:48Z,8,"Gold Coast Tower | ATIS available on 134.5 | PDC YBCG | Airspace, Charts, Tools - vats.im/pac/tools | Pilot Procedures - vats.im/pac/pilot | ATC Feedback - vats.im/pac/helpdesk"
+LPPR_GND,1791752,3,121.040,2026-12-28T01:11:33Z,2026-12-28T01:13:48Z,2026-12-28T01:23:48Z,6,Porto Ground. | For updated charts - charts.portugal-vacc.org/#LPPR | For ATC feedback vats.im/pt_feedback
+KC_E_APP,1190916,5,120.950,2026-12-28T01:12:07Z,2026-12-28T01:13:48Z,2026-12-28T01:13:48Z,1,
+ZSPD_GND,1881995,3,199.998,2026-12-28T01:12:47Z,2026-12-28T01:13:48Z,2026-12-28T01:13:48Z,1,Pudong Ground | Check your FPL -> vatprc.net/flights | China METRIC RVSM in use -> vats.im/rvsm-china | Feedback -> feedback(at)vatprc.net
+SUMU_TWR,1898201,4,118.100,2026-12-28T01:13:11Z,2026-12-28T01:13:48Z,2026-12-28T01:23:48Z,6,CARRASCO TOWER - FIR Montevideo Uruguay | **** firmontevideo.org **** | DISCORD https//discord.vatsur.org/
+ML_TWR,1722507,4,120.500,2026-12-28T01:13:39Z,2026-12-28T01:15:48Z,2026-12-28T01:23:48Z,5,"Melbourne Tower | ATIS available on 118.0 | PDC YMML | Airspace, Charts, Tools - vats.im/pac/tools | Pilot Procedures - vats.im/pac/pilot | ATC Feedback - vats.im/pac/helpdesk"
+JAX_GND,1812993,3,121.900,2026-12-28T01:14:39Z,2026-12-28T01:15:48Z,2026-12-28T01:23:48Z,5,
+ATL_4_CTR,1456808,6,132.975,2026-12-28T01:17:28Z,2026-12-28T01:19:48Z,2026-12-28T01:23:48Z,3,
+MCO_G_APP,1209660,5,199.998,2026-12-28T01:18:47Z,2026-12-28T01:19:48Z,2026-12-28T01:21:48Z,2,"Orlando Approach | Coverage MCO, ORL, SFB, MLB, ISM, LEE COF, XMR, TIX, TTS. | Expect arrival runway assignment on initial contact. Check ATIS. | Feedback www.zjxartcc.org/feedback/new"
+EYW_TWR,1828769,4,118.200,2026-12-28T01:20:04Z,2026-12-28T01:21:48Z,2026-12-28T01:23:48Z,2,"""Key West Tower"" @ KEYW | Feedback? https //zmaartcc.net/feedback"
+EYW_GND,1682059,3,121.900,2026-12-28T01:20:10Z,2026-12-28T01:21:48Z,2026-12-28T01:23:48Z,2,
+ATL_3_TWR,1639277,4,119.100,2026-12-28T01:20:37Z,2026-12-28T01:21:48Z,2026-12-28T01:23:48Z,2,"Welcome to Atlanta! How is my controlling? https //www.ztlartcc.org/feedback/new | Please read/listen to entire PDC & ATIS for contact information and ramp information. | MSFS users want Whiskey Loop? ImagineSim's KATL scenery now includes Taxiway W around apch end of 9L! (not affiliated with ImagineSim) | Link for Standard Taxi Route Names - ztlartcc.org/pdf/ATL_Standard_Coded_Taxi_Routes.pdf | If I do not answer right away, I am not ignoring you. Frequency Priorities 1 - Acft taking off or landing, 2 - Acft actively taxiing, 3 - Acft on ramp, 4 - Acft at gate"
+SLC_C_TWR,1930151,4,119.050,2026-12-28T01:20:58Z,2026-12-28T01:21:48Z,2026-12-28T01:23:48Z,2,Welcome To The Salt Lake City Airport | If i dont awnser right away im not ignoring you i may be a little bit busy and will always get back to you | Hows my driving? zlcartcc.org/feedback | Ramp Is Controlled Call For Push
+EDSB_TWR,1712268,4,134.105,2026-12-28T01:21:44Z,2026-12-28T01:23:48Z,2026-12-28T01:23:48Z,1,Baden Tower | PDC/DCL Datalink [EDSB] - Pilotbriefing vats.im/edsb | You have feedback? Submit it! feedback.vatger.de
