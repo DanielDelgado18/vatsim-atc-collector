@@ -138,6 +138,12 @@ def _summ(out, base, worst, headings):
     return out
 
 
-def prefetch(icaos):
-    """Trae en lote los TAF de varios aeropuertos (una sola petición)."""
+def prefetch(icaos, metar_icaos=()):
+    """Trae en lote los TAF (y los METAR de las llegadas en menos de 2 h), las dos peticiones a la vez."""
+    th = None
+    if metar_icaos:
+        th = threading.Thread(target=_fetch, args=("metar", sorted(set(metar_icaos))), daemon=True)
+        th.start()
     _fetch("taf", sorted(set(icaos)))
+    if th:
+        th.join(25)

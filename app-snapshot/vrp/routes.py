@@ -152,6 +152,8 @@ def suggest(engine, req, now=None):
         raise ValueError("No hay aeropuertos aptos para ese avión")
 
     d = req.get("depart") or {"mode": "now"}
+    if isinstance(d, str):          # aceptar también "now" / "best" como texto
+        d = {"mode": d}
     base = math.ceil((now + 20 * 60) / 300) * 300
     if we:
         # modo evento: salidas cada 30 min hasta que ya no se pueda llegar a tiempo
@@ -275,10 +277,11 @@ def suggest(engine, req, now=None):
     results.sort(key=lambda r: -r["score"])
     # clima en la llegada (TAF en lote para los candidatos)
     cands = results[:max(limit * 2, 30)]
-    weather.prefetch([r["arr"] for r in cands])
     for r in cands:
-        t_on = r["t0"] + (TAXI_OUT + r["amin"]) * 60
-        r["wx"] = weather.assess(r["arr"], t_on, engine.a.headings(r["arr"]), now)
+        r["t_on"] = r["t0"] + (TAXI_OUT + r["amin"]) * 60
+    weather.prefetch([r["arr"] for r in cands], [r["arr"] for r in cands if r["t_on"] - now <= 2 * 3600])
+    for r in cands:
+        r["wx"] = weather.assess(r["arr"], r["t_on"], engine.a.headings(r["arr"]), now)
     if avoid_wx:
         cands = [r for r in cands if r["wx"]["level"] != "malo"]
     out = [_format(engine, r, k + 1, lvl, now) for k, r in enumerate(cands[:limit])]

@@ -18,6 +18,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write      # para encolar la corrida siguiente
 
 jobs:
   collect:
@@ -54,3 +55,10 @@ jobs:
               git add data && git commit -qm "ATC $(date -u +%Y-%m-%dT%H:%MZ) (unido)" && git push -q origin HEAD:main || echo "no se pudo publicar"
             fi
           done
+      - name: Encolar la corrida siguiente
+        # El cron de GitHub se retrasa horas y dejaba huecos de 1-4 h entre corridas. Al terminar bien, cada
+        # corrida lanza la siguiente de inmediato (si falla, no: el cron horario sigue de respaldo y no hay bucles).
+        # Si el cron ya había dejado una en espera, GitHub cancela una de las dos: esas "cancelled" son normales.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run collect.yml -R ${{ github.repository }} --ref main || echo "no se pudo encolar la siguiente"
