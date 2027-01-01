@@ -1,0 +1,12 @@
+callsign,cid,facility,frequency,logon,first_seen,last_seen,snapshots,text
+TOR_CTR,1138610,6,125.775,2027-01-01T00:00:53Z,2027-01-01T00:02:24Z,2027-01-01T00:04:24Z,2,Toronto Centre - (Primary) | PRE-DEPARTURE CLEARANCE (PDC) available upon request via PM or Voice.
+LEX_GND,2022149,3,121.900,2027-01-01T00:00:59Z,2027-01-01T00:02:24Z,2027-01-01T00:10:24Z,5,
+SFO_1_GND,1292064,3,199.998,2027-01-01T00:03:28Z,2027-01-01T00:04:24Z,2027-01-01T00:10:24Z,4,
+USTV_CTR,1679445,6,132.600,2027-01-01T00:03:36Z,2027-01-01T00:04:24Z,2027-01-01T00:06:24Z,2,Òþìåíü êîíòðîëü | Tyumen control | GND-UNL topdown for all aerodromes | discord.com/invite/amrBZ3pqut
+TOR_CTR,1138610,6,125.775,2027-01-01T00:04:28Z,2027-01-01T00:06:24Z,2027-01-01T00:10:24Z,3,Toronto Centre - (Primary) | PRE-DEPARTURE CLEARANCE (PDC) available upon request via PM or Voice.
+LAX_S1_TWR,1814685,4,120.950,2027-01-01T00:06:12Z,2027-01-01T00:08:24Z,2027-01-01T00:10:24Z,2,Los Angeles Tower | Solo valid through 01/04/27 | Always Taxi Full Length Unless Explicitly Assigned an Intersection | Readback all RNAV to Waypoint Instructions | How's my driving? https //laartcc.org/feedback | Thanks for Flying!
+OAK_TWR,1824327,4,127.200,2027-01-01T00:06:25Z,2027-01-01T00:08:24Z,2027-01-01T00:10:24Z,2,Thanks for flying Oakland | Feedback @ oakartcc.org/pilots/feedback
+USTV_CTR,1679445,6,132.600,2027-01-01T00:06:32Z,2027-01-01T00:08:24Z,2027-01-01T00:10:24Z,2,Òþìåíü êîíòðîëü | Tyumen control | GND-UNL topdown for all aerodromes | discord.com/invite/amrBZ3pqut
+SAN_W_APP,1674283,5,119.600,2027-01-01T00:06:46Z,2027-01-01T00:08:24Z,2027-01-01T00:10:24Z,2,Socal Departure/Approach | San Diego Area (SFC-15000)
+LAX_S_GND,1935530,3,121.750,2027-01-01T00:08:32Z,2027-01-01T00:10:24Z,2027-01-01T00:10:24Z,1,"Welcome to LAX, the 5th busiest airport in the USA | Not Taking Pattern | ZLA Charts & Controller Comments laartc.org | Thanks for flying!"
+MEM_2_TWR,1871832,4,119.700,2027-01-01T00:08:51Z,2027-01-01T00:10:24Z,2027-01-01T00:10:24Z,1,
